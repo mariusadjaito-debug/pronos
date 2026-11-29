@@ -16,7 +16,7 @@ const st0=document.createElement('style');st0.textContent=`
 .fm-bar{height:8px;border-radius:99px;background:rgba(255,255,255,.12);overflow:hidden}.fm-bar i{display:block;height:100%;border-radius:99px}
 .fm-cf{display:flex;gap:2px}.fm-cf i{width:7px;height:12px;border-radius:2px;background:rgba(255,255,255,.18)}.fm-cf i.on{background:#c4b5fd}
 .fm-open{display:flex;justify-content:space-between;align-items:center;margin-top:12px;padding-top:10px;border-top:1px solid var(--ln);font-weight:800}
-.pfbg{position:fixed;inset:0;z-index:-1;display:none;background:radial-gradient(120% 80% at 50% 0%,#16233f 0%,#070b14 62%,#03050a 100%)}body.pf .pfbg{display:block}#v-u{padding-bottom:150px}`;document.head.appendChild(st0);
+.pfbg{position:fixed;inset:0;z-index:-1;display:none;background:radial-gradient(120% 80% at 50% 0%,#16233f 0%,#070b14 62%,#03050a 100%)}body.pf .pfbg{display:block}#v-u{padding-bottom:150px}.nip-w{display:flex;flex-direction:column;align-items:flex-end}.nip-co{font-size:.72rem;opacity:.7}.nip-l{font-size:.72rem;color:#fbbf24;margin-left:8px}`;document.head.appendChild(st0);
 const bg=document.createElement('div');bg.className='pfbg';document.body.appendChild(bg);
 const s0=window.show;if(typeof s0==='function')window.show=function(t){s0(t);document.body.classList.toggle('pf',t==='u')};
 const lvl=p=>p>=.8?['ok','Très sûr']:p>=.6?['lm','Sûr']:p>=.5?['mid','Modéré']:['bad','Faible'];
@@ -122,7 +122,8 @@ _mo.rowsOf(m).forEach(r=>{const s=statChoice(m,r);if(!s||s.p<.64||s.k==='k')retu
 const ok=cand.filter(c=>c.pb>=.7);ok.forEach(c=>{c.ev=.4*(c.f10A+c.f10B)/2+.3*c.margin+.2*c.stab+.1*Q.q});ok.sort((a,b)=>b.ev-a.ev);
 const sel=[];ok.forEach(c=>{if(sel.length>=3||sel.some(x=>x.fam===c.fam))return;if(sel.some(x=>{const r=joint(m,x.t,c.t);return r!==null&&(r<.8||r>1.35)}))return;sel.push(c)});
 if(!sel.length)return null;return{sel,best:sel.reduce((a,b)=>b.pb>a.pb?b:a),star:null,q:Q.q}}
-function nipHTML(N){const rows=N.sel.map(c=>{const L=lvl(c.pb);return `<div class="nip-r" data-t="${c.t.replace(/"/g,'&quot;')}"><strong>${N.star===c?'⭐ ':''}${c.t}</strong><b class="n-${L[0]}">${Math.round(c.pb*100)} %</b></div>`}).join('');
+function fromServer(m){const n=m.nip;if(!n||n.v!==2||!n.p)return null;const mk=(a,l)=>({t:a[0],pb:a[1],lbl:l||''}),sel=[mk(n.p)];if(n.a)sel.push(mk(n.a,'audacieux'));return{sel,best:sel[0],star:n.s?sel[0]:null,q:n.k||.9}}
+function nipHTML(N){const rows=N.sel.map(c=>{const L=lvl(c.pb);return `<div class="nip-r" data-t="${c.t.replace(/"/g,'&quot;')}"><strong>${N.star===c?'⭐ ':''}${c.t}${c.lbl?'<span class="nip-l">'+c.lbl+'</span>':''}</strong><span class="nip-w"><b class="n-${L[0]}">${Math.round(c.pb*100)} %</b><small class="nip-co">cote ${(1/c.pb).toFixed(2).replace('.',',')}</small></span></div>`}).join('');
 return `<div class="ai nip" data-cl="nip"><div class="cl-h"><span class="nip-t">NIPER PRO</span><span class="cl-r"><span class="nip-q">Données ${Math.round(N.q*100)} %</span><span class="cl-a">▾</span></span></div><div class="cl-b">${rows}</div></div>`}
 /* ---------- contexte : quel match, quelle analyse enregistrée ---------- */
 function ctx(el){const c=el.closest('.mc');
@@ -141,8 +142,8 @@ if(!L){L=[];M.forEach(x=>{try{if(String(dOf(x.d))!==dk||stOf(x).s!=='pre')return
 const k=Math.min(6,Math.max(1,Math.round(L.length*.15))),i=L.findIndex(z=>z.id===m.h+'|'+m.a+'|'+m.d);
 return i>=0&&i<k&&N.best.pb>=.78}
 function compute(m,key){const ck=key+'|'+m.x+'|'+m.y+'|'+M.length+'|'+((m.z&&m.z.th&&m.z.th.length)||0);if(CACHE.has(ck))return CACHE.get(ck);
-const F=formStats(m),N=niper(m,F);if(N&&dayStar(m,N))N.star=N.best;const o={n:N?nipHTML(N):'',f:F?formHTML(F):''};CACHE.set(ck,o);return o}
-const VER=6;
+const F=formStats(m),SV=fromServer(m),N=SV||niper(m,F);if(N&&!SV&&dayStar(m,N))N.star=N.best;const o={n:N?nipHTML(N):'',f:F?formHTML(F):''};CACHE.set(ck,o);return o}
+const VER=7;
 function stale(c){const n=c.entry&&c.entry.nip;if(!n||n.v===VER)return false;try{const cur=M.find(x=>idOf(x)===c.entry.id);return !!cur&&stOf(cur).s==='pre'}catch(e){return false}}
 function persist(entry,data){try{const arr=rd(),i=arr.findIndex(e=>e.id===entry.id&&e.t===entry.t);if(i>=0&&(!arr[i].nip||arr[i].nip.v!==VER)){arr[i].nip=data;wr(arr)}}catch(e){}}
 /* ---------- repli / dépli ---------- */
