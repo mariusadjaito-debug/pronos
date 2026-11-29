@@ -1,0 +1,34 @@
+RAPPORT n°11 : NIPER PRO v2 (modèle appris)
+29/11/2026 21:03 UTC
+
+Pronostics : 124412 (apprentissage 74288, calibration 25093, test sur des matchs plus récents jamais vus 25031). Modèle publié : niper_model.json
+
+1) Qualité sur le test :
+   probabilité du calcul seule : perte 0.6363 | erreur 0.2225 | AUC 0.6042
+   modèle NIPER PRO v2         : perte 0.6238 | erreur 0.2169 | AUC 0.6389
+
+2) Le modèle dit-il vrai ? (annoncé / réel) :
+   moins de 50 % : 2491 pronostics | annoncé 45.3 % | réel 43.6 %
+   50 à 60 %     : 6644 pronostics | annoncé 56.1 % | réel 55.2 %
+   60 à 70 %     : 8401 pronostics | annoncé 66.0 % | réel 66.6 %
+   70 à 80 %     : 5778 pronostics | annoncé 74.7 % | réel 75.1 %
+   80 % et plus  : 1717 pronostics | annoncé 82.5 % | réel 83.5 %
+
+3) Pronostic principal (un par match, probabilité du modèle de 58 à 71 %, cote juste 1,4 à 1,7) :
+   652 matchs (100 % des matchs) | cote juste moyenne 1.44 | annoncé 69.6 % | RÉEL 75.0 %
+
+4) Pronostic audacieux (un par match, probabilité du modèle de 50 à 58 %, cote juste 1,7 à 2,0) :
+   652 matchs | cote juste moyenne 1.79 | annoncé 55.8 % | RÉEL 57.5 %
+
+5) ⭐ Meilleurs pronostics de la journée (15 % des matchs de chaque jour, probabilité d'au moins 66 %) :
+   118 pronostics | cote juste moyenne 1.43 | annoncé 70.1 % | RÉEL 90.7 %
+
+6) Ce que le modèle juge le plus important :
+   logit p                     : +0.252
+   cote                        : +0.172
+   e10 B                       : +0.129
+   e30 A                       : +0.117
+   e10 A                       : +0.095
+   p                           : +0.094
+   confrontations              : +0.094
+   moyennes ok                 : +0.064
