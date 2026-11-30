@@ -2,6 +2,7 @@
 corrige la calibration, juge le résultat sur des matchs jamais vus, et écrit niper_model.json (utilisé chaque jour par predict5.py) et rapport11.txt."""
 import bisect
 import json
+import random
 from datetime import datetime, timedelta, timezone
 
 import numpy as np
@@ -161,7 +162,8 @@ def run():
         jours.setdefault(te[j]["date"], []).append((q[j], yte[j]))
     top = []
     for lst in jours.values():
-        lst.sort(reverse=True)
+        random.Random(7).shuffle(lst)
+        lst.sort(key=lambda t: -t[0])
         top += [t for t in lst[:max(1, round(len(lst) * .15))] if t[0] >= .66]
     if top:
         L.append(f"   {len(top)} pronostics | cote juste moyenne {1 / mean([a for a, _ in top]):.2f} | annoncé {pct(mean([a for a, _ in top]))} | RÉEL {pct(mean([o for _, o in top]))}")
