@@ -1,34 +1,34 @@
 RAPPORT n°11 : NIPER PRO v2 (modèle appris)
-30/11/2026 06:30 UTC
+01/12/2026 20:18 UTC
 
-Pronostics : 124307 (apprentissage 74165, calibration 25110, test sur des matchs plus récents jamais vus 25032). Modèle publié : niper_model.json
+Pronostics : 126598 (apprentissage 75833, calibration 25379, test sur des matchs plus récents jamais vus 25386). Modèle publié : niper_model.json
 
 1) Qualité sur le test :
-   probabilité du calcul seule : perte 0.6363 | erreur 0.2225 | AUC 0.6042
-   modèle NIPER PRO v2         : perte 0.6235 | erreur 0.2167 | AUC 0.6400
+   probabilité du calcul seule : perte 0.6376 | erreur 0.2231 | AUC 0.6024
+   modèle NIPER PRO v2         : perte 0.6236 | erreur 0.2168 | AUC 0.6420
 
 2) Le modèle dit-il vrai ? (annoncé / réel) :
-   moins de 50 % : 2469 pronostics | annoncé 45.6 % | réel 43.2 %
-   50 à 60 %     : 6500 pronostics | annoncé 55.9 % | réel 55.1 %
-   60 à 70 %     : 8363 pronostics | annoncé 65.7 % | réel 66.3 %
-   70 à 80 %     : 6480 pronostics | annoncé 75.1 % | réel 75.8 %
-   80 % et plus  : 1220 pronostics | annoncé 83.3 % | réel 83.5 %
+   moins de 50 % : 2509 pronostics | annoncé 45.5 % | réel 43.5 %
+   50 à 60 %     : 5857 pronostics | annoncé 55.4 % | réel 54.6 %
+   60 à 70 %     : 9046 pronostics | annoncé 65.2 % | réel 65.1 %
+   70 à 80 %     : 6575 pronostics | annoncé 75.0 % | réel 75.8 %
+   80 % et plus  : 1399 pronostics | annoncé 83.2 % | réel 83.4 %
 
 3) Pronostic principal (un par match, probabilité du modèle de 58 à 71 %, cote juste 1,4 à 1,7) :
-   652 matchs (100 % des matchs) | cote juste moyenne 1.45 | annoncé 69.1 % | RÉEL 69.2 %
+   661 matchs (100 % des matchs) | cote juste moyenne 1.43 | annoncé 70.1 % | RÉEL 73.2 %
 
 4) Pronostic audacieux (un par match, probabilité du modèle de 50 à 58 %, cote juste 1,7 à 2,0) :
-   652 matchs | cote juste moyenne 1.84 | annoncé 54.4 % | RÉEL 57.8 %
+   661 matchs | cote juste moyenne 1.82 | annoncé 54.9 % | RÉEL 57.2 %
 
 5) ⭐ Meilleurs pronostics de la journée (15 % des matchs de chaque jour, probabilité d'au moins 66 %) :
-   118 pronostics | cote juste moyenne 1.45 | annoncé 69.2 % | RÉEL 68.6 %
+   117 pronostics | cote juste moyenne 1.41 | annoncé 71.2 % | RÉEL 76.1 %
 
 6) Ce que le modèle juge le plus important :
-   logit p                     : +0.236
-   cote                        : +0.152
-   e10 B                       : +0.127
-   e30 A                       : +0.114
-   e10 A                       : +0.093
-   p                           : +0.090
-   confrontations              : +0.090
-   moyennes ok                 : +0.063
+   logit p                     : +0.232
+   cote                        : +0.164
+   e30 A                       : +0.123
+   e10 B                       : +0.121
+   p                           : +0.093
+   confrontations              : +0.093
+   e10 A                       : +0.091
+   moyennes ok                 : +0.066
