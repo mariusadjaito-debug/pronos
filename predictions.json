@@ -1,444 +1,6 @@
 {
- "updated": "06/12/2026 01:20 UTC",
+ "updated": "06/12/2026 09:38 UTC",
  "matches": [
-  {
-   "l": "Mexique",
-   "h": "Monterrey",
-   "a": "Guadalajara Chivas",
-   "d": "2026-12-04T03:00:00Z",
-   "x": 1.36,
-   "y": 1.41,
-   "f": {
-    "fh": "DVVNV",
-    "fa": "VNVDV",
-    "h2": [
-     1,
-     1,
-     4,
-     6
-    ],
-    "at": [
-     1.05,
-     1.22
-    ],
-    "df": [
-     0.9,
-     0.72
-    ],
-    "n": [
-     10,
-     10
-    ],
-    "nm": [
-     123,
-     117
-    ]
-   },
-   "z": {
-    "gh": [
-     [
-      2,
-      1
-     ],
-     [
-      3,
-      2
-     ],
-     [
-      6,
-      1
-     ],
-     [
-      1,
-      3
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      1,
-      0
-     ],
-     [
-      2,
-      1
-     ],
-     [
-      0,
-      1
-     ],
-     [
-      3,
-      3
-     ],
-     [
-      0,
-      0
-     ]
-    ],
-    "ga": [
-     [
-      2,
-      2
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      1,
-      0
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      3,
-      0
-     ],
-     [
-      2,
-      2
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      1,
-      0
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      1,
-      2
-     ]
-    ],
-    "hm": [
-     [
-      0,
-      2
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      3,
-      1
-     ],
-     [
-      2,
-      4
-     ],
-     [
-      2,
-      3
-     ],
-     [
-      0,
-      1
-     ]
-    ],
-    "th": [
-     [
-      0,
-      2
-     ],
-     [
-      0,
-      2
-     ],
-     [
-      4,
-      0
-     ],
-     [
-      0,
-      1
-     ],
-     [
-      2,
-      2
-     ],
-     [
-      2,
-      3
-     ],
-     [
-      1,
-      2
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      1,
-      3
-     ],
-     [
-      2,
-      1
-     ],
-     [
-      0,
-      3
-     ],
-     [
-      3,
-      2
-     ],
-     [
-      1,
-      2
-     ],
-     [
-      2,
-      0
-     ],
-     [
-      6,
-      1
-     ],
-     [
-      0,
-      2
-     ],
-     [
-      1,
-      3
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      1,
-      0
-     ],
-     [
-      2,
-      4
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      2,
-      1
-     ],
-     [
-      4,
-      1
-     ],
-     [
-      0,
-      1
-     ],
-     [
-      3,
-      3
-     ],
-     [
-      0,
-      4
-     ],
-     [
-      1,
-      0
-     ],
-     [
-      2,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      2,
-      0
-     ]
-    ],
-    "ts": {
-     "s": [
-      [],
-      []
-     ],
-     "c": [
-      [],
-      []
-     ],
-     "f": [
-      [],
-      []
-     ],
-     "k": [
-      [],
-      []
-     ],
-     "r": [
-      [],
-      []
-     ]
-    },
-    "ta": [
-     [
-      5,
-      0
-     ],
-     [
-      3,
-      2
-     ],
-     [
-      2,
-      2
-     ],
-     [
-      1,
-      4
-     ],
-     [
-      5,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      1,
-      3
-     ],
-     [
-      2,
-      0
-     ],
-     [
-      2,
-      2
-     ],
-     [
-      1,
-      2
-     ],
-     [
-      0,
-      2
-     ],
-     [
-      1,
-      0
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      1,
-      0
-     ],
-     [
-      5,
-      2
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      3,
-      0
-     ],
-     [
-      3,
-      0
-     ],
-     [
-      2,
-      2
-     ],
-     [
-      0,
-      2
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      1,
-      0
-     ],
-     [
-      1,
-      0
-     ],
-     [
-      4,
-      2
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      1,
-      0
-     ],
-     [
-      1,
-      2
-     ],
-     [
-      4,
-      1
-     ]
-    ],
-    "sx": {
-     "h": {
-      "gf": [
-       1.43,
-       1.47
-      ]
-     },
-     "a": {
-      "gf": [
-       1.8,
-       1.1
-      ]
-     },
-     "la": {
-      "gf": 1.42
-     }
-    }
-   },
-   "hc": "https://r2.thesportsdb.com/images/media/team/badge/yglj911721542561.png",
-   "ac": "https://r2.thesportsdb.com/images/media/team/badge/mp1box1593452087.png",
-   "i": null,
-   "st": "fin",
-   "sc": [
-    0,
-    0
-   ],
-   "e": {}
-  },
   {
    "l": "Turquie",
    "h": "Galatasaray",
@@ -26340,11 +25902,8 @@
    "hc": "https://crests.football-data.org/61.png",
    "ac": "https://crests.football-data.org/64.png",
    "i": 560676,
-   "st": "fin",
-   "sc": [
-    3,
-    0
-   ],
+   "st": "pre",
+   "sc": null,
    "e": {
     "s": [
      14.06,
@@ -26365,6 +25924,18 @@
     "r": [
      5.25,
      5.55
+    ]
+   },
+   "nip": {
+    "v": 2,
+    "p": [
+     "Moins de 3,5 buts",
+     0.688
+    ],
+    "k": 1.0,
+    "a": [
+     "Chelsea : moins de 1,5 buts",
+     0.551
     ]
    }
   },
@@ -27284,8 +26855,11 @@
    "hc": "https://crests.football-data.org/387.png",
    "ac": "https://crests.football-data.org/72.png",
    "i": 561977,
-   "st": "pre",
-   "sc": null,
+   "st": "fin",
+   "sc": [
+    2,
+    4
+   ],
    "e": {
     "s": [
      12.58,
@@ -27307,19 +26881,6 @@
      5.59,
      4.41
     ]
-   },
-   "nip": {
-    "v": 2,
-    "p": [
-     "Handicap Swansea +0,5",
-     0.714
-    ],
-    "k": 1.0,
-    "a": [
-     "Double chance : Bristol City ou nul",
-     0.551
-    ],
-    "s": 1
    }
   },
   {
@@ -28104,8 +27665,11 @@
    "hc": "https://crests.football-data.org/60.png",
    "ac": "https://crests.football-data.org/59.png",
    "i": 561983,
-   "st": "pre",
-   "sc": null,
+   "st": "fin",
+   "sc": [
+    3,
+    1
+   ],
    "e": {
     "s": [
      17.63,
@@ -28126,18 +27690,6 @@
     "r": [
      6.25,
      4.41
-    ]
-   },
-   "nip": {
-    "v": 2,
-    "p": [
-     "Tirs totaux : plus de 24,5",
-     0.688
-    ],
-    "k": 0.73,
-    "a": [
-     "Les deux marquent : oui",
-     0.551
     ]
    }
   },
@@ -29057,8 +28609,11 @@
    "hc": "https://crests.football-data.org/346.png",
    "ac": "https://crests.football-data.org/384.png",
    "i": 561984,
-   "st": "pre",
-   "sc": null,
+   "st": "fin",
+   "sc": [
+    1,
+    2
+   ],
    "e": {
     "s": [
      14.89,
@@ -29080,19 +28635,6 @@
      5.59,
      5.52
     ]
-   },
-   "nip": {
-    "v": 2,
-    "p": [
-     "Fautes : moins de 24,5",
-     0.714
-    ],
-    "k": 1.0,
-    "a": [
-     "Tirs totaux : plus de 27,5",
-     0.551
-    ],
-    "s": 1
    }
   },
   {
@@ -30011,8 +29553,11 @@
    "hc": "https://crests.football-data.org/343.png",
    "ac": "https://crests.football-data.org/342.png",
    "i": 561988,
-   "st": "pre",
-   "sc": null,
+   "st": "fin",
+   "sc": [
+    1,
+    1
+   ],
    "e": {
     "s": [
      22.93,
@@ -30033,18 +29578,6 @@
     "r": [
      7.61,
      3.72
-    ]
-   },
-   "nip": {
-    "v": 2,
-    "p": [
-     "Fautes : moins de 22,5",
-     0.71
-    ],
-    "k": 1.0,
-    "a": [
-     "Tirs cadrés : plus de 9,5",
-     0.535
     ]
    }
   },
@@ -31399,11 +30932,8 @@
    "hc": "https://crests.football-data.org/5335.png",
    "ac": "https://crests.football-data.org/560.png",
    "i": 564772,
-   "st": "fin",
-   "sc": [
-    1,
-    2
-   ],
+   "st": "pre",
+   "sc": null,
    "e": {
     "s": [
      16.03,
@@ -31424,6 +30954,18 @@
     "r": [
      6.48,
      7.03
+    ]
+   },
+   "nip": {
+    "v": 2,
+    "p": [
+     "Plus de 2,5 buts",
+     0.71
+    ],
+    "k": 0.58,
+    "a": [
+     "Double chance : nul ou Deportivo",
+     0.551
     ]
    }
   },
@@ -42633,6 +42175,753 @@
   },
   {
    "l": "Premier League",
+   "h": "Man United",
+   "a": "Coventry City",
+   "d": "2026-12-05T15:00:00Z",
+   "x": 2.22,
+   "y": 1.31,
+   "f": {
+    "fh": "DNDDD",
+    "fa": "VDVDV",
+    "h2": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "at": [
+     1.12,
+     0.92
+    ],
+    "df": [
+     1.25,
+     1.34
+    ],
+    "n": [
+     10,
+     6
+    ],
+    "nm": [
+     89,
+     13
+    ]
+   },
+   "z": {
+    "gh": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      0,
+      4
+     ]
+    ],
+    "ga": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      0,
+      3
+     ]
+    ],
+    "hm": [],
+    "s": [
+     [
+      35,
+      23,
+      31,
+      40,
+      42,
+      22,
+      24,
+      27,
+      38,
+      37
+     ],
+     [
+      24,
+      27,
+      34,
+      28,
+      30,
+      30
+     ]
+    ],
+    "c": [
+     [
+      15,
+      10,
+      11,
+      12,
+      16,
+      5,
+      7,
+      9,
+      15,
+      12
+     ],
+     [
+      7,
+      7,
+      6,
+      6,
+      11,
+      9
+     ]
+    ],
+    "f": [
+     [
+      27,
+      15,
+      23,
+      16,
+      19,
+      27,
+      29,
+      30,
+      27,
+      26
+     ],
+     [
+      23,
+      24,
+      22,
+      29,
+      16,
+      23
+     ]
+    ],
+    "k": [
+     [
+      6,
+      6,
+      4,
+      3,
+      4,
+      4,
+      8,
+      5,
+      2,
+      4
+     ],
+     [
+      2,
+      3,
+      2,
+      4,
+      2,
+      2
+     ]
+    ],
+    "r": [
+     [
+      15,
+      15,
+      5,
+      13,
+      12,
+      13,
+      8,
+      9,
+      9,
+      10
+     ],
+     [
+      10,
+      9,
+      8,
+      8,
+      4,
+      12
+     ]
+    ],
+    "th": [
+     [
+      2,
+      0
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "ts": {
+     "s": [
+      [
+       18,
+       25,
+       27,
+       30,
+       16,
+       23,
+       28,
+       26,
+       25,
+       30,
+       35,
+       25,
+       23,
+       31,
+       26,
+       40,
+       24,
+       29,
+       42,
+       32,
+       22,
+       41,
+       24,
+       25,
+       27,
+       31,
+       38,
+       38,
+       37,
+       25
+      ],
+      [
+       24,
+       17,
+       27,
+       36,
+       34,
+       28,
+       28,
+       25,
+       29,
+       30,
+       25,
+       30,
+       34
+      ]
+     ],
+     "c": [
+      [
+       8,
+       7,
+       12,
+       11,
+       6,
+       7,
+       14,
+       10,
+       8,
+       10,
+       15,
+       4,
+       10,
+       11,
+       5,
+       12,
+       9,
+       9,
+       16,
+       9,
+       5,
+       12,
+       7,
+       8,
+       9,
+       15,
+       15,
+       14,
+       12,
+       8
+      ],
+      [
+       7,
+       5,
+       7,
+       13,
+       6,
+       12,
+       6,
+       5,
+       6,
+       11,
+       12,
+       9,
+       10
+      ]
+     ],
+     "f": [
+      [
+       21,
+       20,
+       15,
+       23,
+       14,
+       19,
+       25,
+       31,
+       15,
+       19,
+       27,
+       25,
+       15,
+       23,
+       24,
+       16,
+       19,
+       19,
+       19,
+       18,
+       27,
+       14,
+       29,
+       21,
+       30,
+       28,
+       27,
+       22,
+       26,
+       26
+      ],
+      [
+       23,
+       19,
+       24,
+       24,
+       22,
+       13,
+       29,
+       20,
+       25,
+       16,
+       26,
+       23,
+       21
+      ]
+     ],
+     "k": [
+      [
+       5,
+       2,
+       3,
+       4,
+       2,
+       5,
+       5,
+       6,
+       5,
+       5,
+       6,
+       4,
+       6,
+       4,
+       3,
+       3,
+       1,
+       3,
+       4,
+       6,
+       4,
+       3,
+       8,
+       4,
+       5,
+       8,
+       2,
+       2,
+       4,
+       6
+      ],
+      [
+       2,
+       5,
+       3,
+       1,
+       2,
+       2,
+       4,
+       2,
+       5,
+       2,
+       3,
+       2,
+       2
+      ]
+     ],
+     "r": [
+      [
+       7,
+       11,
+       10,
+       7,
+       8,
+       11,
+       8,
+       6,
+       12,
+       14,
+       15,
+       8,
+       15,
+       5,
+       15,
+       13,
+       3,
+       7,
+       12,
+       7,
+       13,
+       16,
+       8,
+       5,
+       9,
+       15,
+       9,
+       20,
+       10,
+       7
+      ],
+      [
+       10,
+       8,
+       9,
+       8,
+       8,
+       8,
+       8,
+       10,
+       8,
+       4,
+       10,
+       12,
+       11
+      ]
+     ]
+    },
+    "ta": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      2,
+      0
+     ]
+    ],
+    "sx": {
+     "h": {
+      "gf": [
+       1.6,
+       1.57
+      ],
+      "sh": [
+       16.2,
+       12.57
+      ],
+      "st": [
+       5.5,
+       4.43
+      ],
+      "fl": [
+       10.6,
+       11.3
+      ],
+      "yc": [
+       2.13,
+       1.83
+      ],
+      "cn": [
+       5.27,
+       4.93
+      ],
+      "xg": [
+       2.24,
+       1.78
+      ]
+     },
+     "a": {
+      "gf": [
+       1.15,
+       1.85
+      ],
+      "sh": [
+       11.69,
+       16.54
+      ],
+      "st": [
+       3.92,
+       4.46
+      ],
+      "fl": [
+       10.69,
+       11.23
+      ],
+      "yc": [
+       1.0,
+       1.54
+      ],
+      "cn": [
+       3.62,
+       5.15
+      ],
+      "xg": [
+       1.6,
+       1.99
+      ]
+     },
+     "la": {
+      "gf": 1.38,
+      "sh": 13.02,
+      "st": 4.28,
+      "fl": 11.08,
+      "yc": 1.96,
+      "cn": 4.95
+     }
+    }
+   },
+   "hc": "https://crests.football-data.org/66.png",
+   "ac": "https://crests.football-data.org/1076.png",
+   "i": 560673,
+   "st": "pre",
+   "sc": null,
+   "e": {
+    "s": [
+     23.02,
+     10.32
+    ],
+    "c": [
+     6.38,
+     3.95
+    ],
+    "f": [
+     10.56,
+     11.34
+    ],
+    "k": [
+     1.43,
+     1.18
+    ],
+    "r": [
+     6.47,
+     3.37
+    ]
+   },
+   "nip": {
+    "v": 2,
+    "p": [
+     "Double chance : Man United ou nul",
+     0.688
+    ],
+    "k": 0.68,
+    "a": [
+     "Man United : plus de 1,5 buts",
+     0.551
+    ]
+   }
+  },
+  {
+   "l": "Premier League",
    "h": "Leeds United",
    "a": "Ipswich Town",
    "d": "2026-12-05T15:00:00Z",
@@ -43530,11 +43819,8 @@
    "hc": "https://crests.football-data.org/341.png",
    "ac": "https://crests.football-data.org/349.png",
    "i": 560674,
-   "st": "fin",
-   "sc": [
-    2,
-    1
-   ],
+   "st": "pre",
+   "sc": null,
    "e": {
     "s": [
      17.87,
@@ -43556,6 +43842,19 @@
      5.48,
      3.43
     ]
+   },
+   "nip": {
+    "v": 2,
+    "p": [
+     "Leeds United : moins de 2,5 buts",
+     0.714
+    ],
+    "k": 0.85,
+    "a": [
+     "Leeds United : plus de 1,5 buts",
+     0.551
+    ],
+    "s": 1
    }
   },
   {
@@ -44268,11 +44567,8 @@
    "hc": "https://crests.football-data.org/bournemouth.png",
    "ac": "https://crests.football-data.org/322.png",
    "i": 560678,
-   "st": "fin",
-   "sc": [
-    0,
-    2
-   ],
+   "st": "pre",
+   "sc": null,
    "e": {
     "s": [
      16.99,
@@ -44294,6 +44590,19 @@
      6.11,
      3.97
     ]
+   },
+   "nip": {
+    "v": 2,
+    "p": [
+     "Tirs totaux : moins de 28,5",
+     0.714
+    ],
+    "k": 0.68,
+    "a": [
+     "Corn. : moins de 10,5",
+     0.551
+    ],
+    "s": 1
    }
   },
   {
@@ -45212,11 +45521,8 @@
    "hc": "https://crests.football-data.org/58.png",
    "ac": "https://crests.football-data.org/354.png",
    "i": 560679,
-   "st": "fin",
-   "sc": [
-    3,
-    3
-   ],
+   "st": "pre",
+   "sc": null,
    "e": {
     "s": [
      17.02,
@@ -45238,751 +45544,16 @@
      6.56,
      3.82
     ]
-   }
-  },
-  {
-   "l": "Premier League",
-   "h": "Man United",
-   "a": "Coventry City",
-   "d": "2026-12-05T15:00:00Z",
-   "x": 2.22,
-   "y": 1.31,
-   "f": {
-    "fh": "DNDDD",
-    "fa": "VDVDV",
-    "h2": [
-     0,
-     0,
-     0,
-     0
-    ],
-    "at": [
-     1.12,
-     0.92
-    ],
-    "df": [
-     1.25,
-     1.34
-    ],
-    "n": [
-     10,
-     6
-    ],
-    "nm": [
-     89,
-     13
-    ]
-   },
-   "z": {
-    "gh": [
-     [
-      1,
-      2
-     ],
-     [
-      2,
-      1
-     ],
-     [
-      3,
-      2
-     ],
-     [
-      3,
-      2
-     ],
-     [
-      5,
-      2
-     ],
-     [
-      0,
-      1
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      0,
-      3
-     ],
-     [
-      4,
-      4
-     ],
-     [
-      0,
-      4
-     ]
-    ],
-    "ga": [
-     [
-      0,
-      3
-     ],
-     [
-      0,
-      1
-     ],
-     [
-      1,
-      0
-     ],
-     [
-      1,
-      3
-     ],
-     [
-      1,
-      3
-     ],
-     [
-      0,
-      3
-     ]
-    ],
-    "hm": [],
-    "s": [
-     [
-      35,
-      23,
-      31,
-      40,
-      42,
-      22,
-      24,
-      27,
-      38,
-      37
-     ],
-     [
-      24,
-      27,
-      34,
-      28,
-      30,
-      30
-     ]
-    ],
-    "c": [
-     [
-      15,
-      10,
-      11,
-      12,
-      16,
-      5,
-      7,
-      9,
-      15,
-      12
-     ],
-     [
-      7,
-      7,
-      6,
-      6,
-      11,
-      9
-     ]
-    ],
-    "f": [
-     [
-      27,
-      15,
-      23,
-      16,
-      19,
-      27,
-      29,
-      30,
-      27,
-      26
-     ],
-     [
-      23,
-      24,
-      22,
-      29,
-      16,
-      23
-     ]
-    ],
-    "k": [
-     [
-      6,
-      6,
-      4,
-      3,
-      4,
-      4,
-      8,
-      5,
-      2,
-      4
-     ],
-     [
-      2,
-      3,
-      2,
-      4,
-      2,
-      2
-     ]
-    ],
-    "r": [
-     [
-      15,
-      15,
-      5,
-      13,
-      12,
-      13,
-      8,
-      9,
-      9,
-      10
-     ],
-     [
-      10,
-      9,
-      8,
-      8,
-      4,
-      12
-     ]
-    ],
-    "th": [
-     [
-      2,
-      0
-     ],
-     [
-      3,
-      2
-     ],
-     [
-      3,
-      2
-     ],
-     [
-      2,
-      0
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      1,
-      0
-     ],
-     [
-      2,
-      1
-     ],
-     [
-      1,
-      2
-     ],
-     [
-      3,
-      1
-     ],
-     [
-      2,
-      2
-     ],
-     [
-      1,
-      2
-     ],
-     [
-      1,
-      0
-     ],
-     [
-      2,
-      1
-     ],
-     [
-      3,
-      2
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      3,
-      2
-     ],
-     [
-      3,
-      0
-     ],
-     [
-      0,
-      2
-     ],
-     [
-      5,
-      2
-     ],
-     [
-      2,
-      2
-     ],
-     [
-      0,
-      1
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      0,
-      3
-     ],
-     [
-      0,
-      2
-     ],
-     [
-      4,
-      4
-     ],
-     [
-      0,
-      4
-     ],
-     [
-      0,
-      4
-     ],
-     [
-      1,
-      2
-     ]
-    ],
-    "ts": {
-     "s": [
-      [
-       18,
-       25,
-       27,
-       30,
-       16,
-       23,
-       28,
-       26,
-       25,
-       30,
-       35,
-       25,
-       23,
-       31,
-       26,
-       40,
-       24,
-       29,
-       42,
-       32,
-       22,
-       41,
-       24,
-       25,
-       27,
-       31,
-       38,
-       38,
-       37,
-       25
-      ],
-      [
-       24,
-       17,
-       27,
-       36,
-       34,
-       28,
-       28,
-       25,
-       29,
-       30,
-       25,
-       30,
-       34
-      ]
-     ],
-     "c": [
-      [
-       8,
-       7,
-       12,
-       11,
-       6,
-       7,
-       14,
-       10,
-       8,
-       10,
-       15,
-       4,
-       10,
-       11,
-       5,
-       12,
-       9,
-       9,
-       16,
-       9,
-       5,
-       12,
-       7,
-       8,
-       9,
-       15,
-       15,
-       14,
-       12,
-       8
-      ],
-      [
-       7,
-       5,
-       7,
-       13,
-       6,
-       12,
-       6,
-       5,
-       6,
-       11,
-       12,
-       9,
-       10
-      ]
-     ],
-     "f": [
-      [
-       21,
-       20,
-       15,
-       23,
-       14,
-       19,
-       25,
-       31,
-       15,
-       19,
-       27,
-       25,
-       15,
-       23,
-       24,
-       16,
-       19,
-       19,
-       19,
-       18,
-       27,
-       14,
-       29,
-       21,
-       30,
-       28,
-       27,
-       22,
-       26,
-       26
-      ],
-      [
-       23,
-       19,
-       24,
-       24,
-       22,
-       13,
-       29,
-       20,
-       25,
-       16,
-       26,
-       23,
-       21
-      ]
-     ],
-     "k": [
-      [
-       5,
-       2,
-       3,
-       4,
-       2,
-       5,
-       5,
-       6,
-       5,
-       5,
-       6,
-       4,
-       6,
-       4,
-       3,
-       3,
-       1,
-       3,
-       4,
-       6,
-       4,
-       3,
-       8,
-       4,
-       5,
-       8,
-       2,
-       2,
-       4,
-       6
-      ],
-      [
-       2,
-       5,
-       3,
-       1,
-       2,
-       2,
-       4,
-       2,
-       5,
-       2,
-       3,
-       2,
-       2
-      ]
-     ],
-     "r": [
-      [
-       7,
-       11,
-       10,
-       7,
-       8,
-       11,
-       8,
-       6,
-       12,
-       14,
-       15,
-       8,
-       15,
-       5,
-       15,
-       13,
-       3,
-       7,
-       12,
-       7,
-       13,
-       16,
-       8,
-       5,
-       9,
-       15,
-       9,
-       20,
-       10,
-       7
-      ],
-      [
-       10,
-       8,
-       9,
-       8,
-       8,
-       8,
-       8,
-       10,
-       8,
-       4,
-       10,
-       12,
-       11
-      ]
-     ]
-    },
-    "ta": [
-     [
-      0,
-      3
-     ],
-     [
-      0,
-      1
-     ],
-     [
-      0,
-      1
-     ],
-     [
-      0,
-      5
-     ],
-     [
-      1,
-      0
-     ],
-     [
-      4,
-      1
-     ],
-     [
-      1,
-      3
-     ],
-     [
-      0,
-      1
-     ],
-     [
-      3,
-      1
-     ],
-     [
-      1,
-      3
-     ],
-     [
-      3,
-      2
-     ],
-     [
-      0,
-      3
-     ],
-     [
-      2,
-      0
-     ]
-    ],
-    "sx": {
-     "h": {
-      "gf": [
-       1.6,
-       1.57
-      ],
-      "sh": [
-       16.2,
-       12.57
-      ],
-      "st": [
-       5.5,
-       4.43
-      ],
-      "fl": [
-       10.6,
-       11.3
-      ],
-      "yc": [
-       2.13,
-       1.83
-      ],
-      "cn": [
-       5.27,
-       4.93
-      ],
-      "xg": [
-       2.24,
-       1.78
-      ]
-     },
-     "a": {
-      "gf": [
-       1.15,
-       1.85
-      ],
-      "sh": [
-       11.69,
-       16.54
-      ],
-      "st": [
-       3.92,
-       4.46
-      ],
-      "fl": [
-       10.69,
-       11.23
-      ],
-      "yc": [
-       1.0,
-       1.54
-      ],
-      "cn": [
-       3.62,
-       5.15
-      ],
-      "xg": [
-       1.6,
-       1.99
-      ]
-     },
-     "la": {
-      "gf": 1.38,
-      "sh": 13.02,
-      "st": 4.28,
-      "fl": 11.08,
-      "yc": 1.96,
-      "cn": 4.95
-     }
-    }
-   },
-   "hc": "https://crests.football-data.org/66.png",
-   "ac": "https://crests.football-data.org/1076.png",
-   "i": 560673,
-   "st": "pre",
-   "sc": null,
-   "e": {
-    "s": [
-     23.03,
-     10.32
-    ],
-    "c": [
-     6.38,
-     3.95
-    ],
-    "f": [
-     10.56,
-     11.34
-    ],
-    "k": [
-     1.43,
-     1.18
-    ],
-    "r": [
-     6.47,
-     3.37
-    ]
    },
    "nip": {
     "v": 2,
     "p": [
-     "Double chance : Man United ou nul",
+     "Double chance : Aston Villa ou Crystal Palace",
      0.688
     ],
-    "k": 0.68,
+    "k": 1.0,
     "a": [
-     "Man United : plus de 1,5 buts",
+     "Les deux marquent : oui",
      0.551
     ]
    }
@@ -46769,8 +46340,11 @@
    "hc": "https://crests.football-data.org/715.png",
    "ac": "https://crests.football-data.org/1126.png",
    "i": 561978,
-   "st": "pre",
-   "sc": null,
+   "st": "fin",
+   "sc": [
+    3,
+    2
+   ],
    "e": {
     "s": [
      21.87,
@@ -46791,18 +46365,6 @@
     "r": [
      9.21,
      3.77
-    ]
-   },
-   "nip": {
-    "v": 2,
-    "p": [
-     "Cardiff : moins de 2,5 buts",
-     0.688
-    ],
-    "k": 0.7,
-    "a": [
-     "Victoire Cardiff (V1)",
-     0.551
     ]
    }
   },
@@ -47714,8 +47276,11 @@
    "hc": "https://crests.football-data.org/68.png",
    "ac": "https://crests.football-data.org/404.png",
    "i": 561980,
-   "st": "pre",
-   "sc": null,
+   "st": "fin",
+   "sc": [
+    1,
+    1
+   ],
    "e": {
     "s": [
      15.08,
@@ -47736,18 +47301,6 @@
     "r": [
      5.55,
      3.25
-    ]
-   },
-   "nip": {
-    "v": 2,
-    "p": [
-     "Double chance : Norwich ou nul",
-     0.688
-    ],
-    "k": 0.95,
-    "a": [
-     "Les deux marquent : oui",
-     0.551
     ]
    }
   },
@@ -48659,8 +48212,11 @@
    "hc": "https://crests.football-data.org/348.png",
    "ac": "https://crests.football-data.org/332.png",
    "i": 561981,
-   "st": "pre",
-   "sc": null,
+   "st": "fin",
+   "sc": [
+    2,
+    1
+   ],
    "e": {
     "s": [
      11.76,
@@ -48682,19 +48238,6 @@
      4.62,
      5.64
     ]
-   },
-   "nip": {
-    "v": 2,
-    "p": [
-     "Fautes : moins de 24,5",
-     0.714
-    ],
-    "k": 0.95,
-    "a": [
-     "Tirs totaux : moins de 27,5",
-     0.551
-    ],
-    "s": 1
    }
   },
   {
@@ -49479,8 +49022,11 @@
    "hc": "https://crests.football-data.org/76.png",
    "ac": "https://crests.football-data.org/340.png",
    "i": 561982,
-   "st": "pre",
-   "sc": null,
+   "st": "fin",
+   "sc": [
+    4,
+    1
+   ],
    "e": {
     "s": [
      21.06,
@@ -49502,19 +49048,6 @@
      7.28,
      3.79
     ]
-   },
-   "nip": {
-    "v": 2,
-    "p": [
-     "Plus de 1,5 buts",
-     0.714
-    ],
-    "k": 0.7,
-    "a": [
-     "Corn. : plus de 10,5",
-     0.535
-    ],
-    "s": 1
    }
   },
   {
@@ -50433,8 +49966,11 @@
    "hc": "https://crests.football-data.org/325.png",
    "ac": "https://crests.football-data.org/74.png",
    "i": 561985,
-   "st": "pre",
-   "sc": null,
+   "st": "fin",
+   "sc": [
+    0,
+    2
+   ],
    "e": {
     "s": [
      10.89,
@@ -50455,18 +49991,6 @@
     "r": [
      5.46,
      4.51
-    ]
-   },
-   "nip": {
-    "v": 2,
-    "p": [
-     "Double chance : Portsmouth ou West Brom",
-     0.688
-    ],
-    "k": 1.0,
-    "a": [
-     "Tirs totaux : moins de 23,5",
-     0.551
     ]
    }
   },
@@ -51386,8 +50910,11 @@
    "hc": "https://crests.football-data.org/70.png",
    "ac": "https://crests.football-data.org/69.png",
    "i": 561986,
-   "st": "pre",
-   "sc": null,
+   "st": "fin",
+   "sc": [
+    1,
+    0
+   ],
    "e": {
     "s": [
      10.75,
@@ -51409,19 +50936,6 @@
      4.65,
      4.83
     ]
-   },
-   "nip": {
-    "v": 2,
-    "p": [
-     "Corn. : plus de 7,5",
-     0.714
-    ],
-    "k": 1.0,
-    "a": [
-     "Fautes : moins de 22,5",
-     0.551
-    ],
-    "s": 1
    }
   },
   {
@@ -54300,7 +53814,8 @@
     "a": [
      "Les deux marquent : oui",
      0.551
-    ]
+    ],
+    "s": 1
    }
   },
   {
@@ -56052,7 +55567,8 @@
     "a": [
      "Plus de 2,5 buts",
      0.551
-    ]
+    ],
+    "s": 1
    }
   },
   {
@@ -76250,11 +75766,8 @@
    "hc": "https://crests.football-data.org/87.png",
    "ac": "https://crests.football-data.org/88.png",
    "i": 564777,
-   "st": "fin",
-   "sc": [
-    2,
-    1
-   ],
+   "st": "pre",
+   "sc": null,
    "e": {
     "s": [
      18.25,
@@ -76275,6 +75788,18 @@
     "r": [
      5.65,
      4.6
+    ]
+   },
+   "nip": {
+    "v": 2,
+    "p": [
+     "Levante : moins de 1,5 buts",
+     0.688
+    ],
+    "k": 0.95,
+    "a": [
+     "Les deux marquent : oui",
+     0.535
     ]
    }
   },
@@ -77969,8 +77494,11 @@
    "hc": "https://crests.football-data.org/672.png",
    "ac": "https://crests.football-data.org/675.png",
    "i": 558816,
-   "st": "pre",
-   "sc": null,
+   "st": "fin",
+   "sc": [
+    1,
+    0
+   ],
    "e": {
     "s": [
      10.28,
@@ -77991,18 +77519,6 @@
     "r": [
      3.35,
      6.56
-    ]
-   },
-   "nip": {
-    "v": 2,
-    "p": [
-     "Tirs cadrés : plus de 8,5",
-     0.714
-    ],
-    "k": 0.95,
-    "a": [
-     "Tirs totaux : plus de 29,5",
-     0.551
     ]
    }
   },
@@ -78922,8 +78438,11 @@
    "hc": "https://crests.football-data.org/5529.png",
    "ac": "https://crests.football-data.org/1903.png",
    "i": 567369,
-   "st": "pre",
-   "sc": null,
+   "st": "fin",
+   "sc": [
+    0,
+    4
+   ],
    "e": {
     "s": [
      10.1,
@@ -78944,18 +78463,6 @@
     "r": [
      2.85,
      8.74
-    ]
-   },
-   "nip": {
-    "v": 2,
-    "p": [
-     "Tirs cadrés : moins de 10,5",
-     0.688
-    ],
-    "k": 1.0,
-    "a": [
-     "Handicap SL Benfica -1,5",
-     0.551
     ]
    }
   },
@@ -81706,11 +81213,8 @@
    "hc": "https://crests.football-data.org/521.png",
    "ac": "https://crests.football-data.org/519.png",
    "i": 559606,
-   "st": "fin",
-   "sc": [
-    1,
-    1
-   ],
+   "st": "pre",
+   "sc": null,
    "e": {
     "s": [
      13.19,
@@ -81731,6 +81235,18 @@
     "r": [
      5.69,
      3.81
+    ]
+   },
+   "nip": {
+    "v": 2,
+    "p": [
+     "Tirs totaux : plus de 20,5",
+     0.688
+    ],
+    "k": 1.0,
+    "a": [
+     "Handicap Lille -0,5",
+     0.551
     ]
    }
   },
@@ -86520,11 +86036,8 @@
    "hc": "https://crests.football-data.org/351.png",
    "ac": "https://crests.football-data.org/397.png",
    "i": 560680,
-   "st": "fin",
-   "sc": [
-    0,
-    0
-   ],
+   "st": "pre",
+   "sc": null,
    "e": {
     "s": [
      13.44,
@@ -86545,6 +86058,18 @@
     "r": [
      4.6,
      4.33
+    ]
+   },
+   "nip": {
+    "v": 2,
+    "p": [
+     "Double chance : nul ou Brighton Hove",
+     0.714
+    ],
+    "k": 1.0,
+    "a": [
+     "Handicap Nottingham +0,5",
+     0.551
     ]
    }
   },
@@ -87464,11 +86989,8 @@
    "hc": "https://crests.football-data.org/94.png",
    "ac": "https://crests.football-data.org/92.png",
    "i": 564776,
-   "st": "fin",
-   "sc": [
-    3,
-    1
-   ],
+   "st": "pre",
+   "sc": null,
    "e": {
     "s": [
      16.47,
@@ -87489,6 +87011,18 @@
     "r": [
      6.44,
      5.35
+    ]
+   },
+   "nip": {
+    "v": 2,
+    "p": [
+     "Handicap Real Sociedad +1,5",
+     0.688
+    ],
+    "k": 1.0,
+    "a": [
+     "Fautes : plus de 21,5",
+     0.551
     ]
    }
   },
@@ -91253,8 +90787,11 @@
    "hc": "https://crests.football-data.org/6806.png",
    "ac": "https://crests.football-data.org/1915.png",
    "i": 558817,
-   "st": "pre",
-   "sc": null,
+   "st": "fin",
+   "sc": [
+    0,
+    3
+   ],
    "e": {
     "s": [
      12.35,
@@ -91275,18 +90812,6 @@
     "r": [
      4.25,
      6.14
-    ]
-   },
-   "nip": {
-    "v": 2,
-    "p": [
-     "Les deux marquent : oui",
-     0.688
-    ],
-    "k": 1.0,
-    "a": [
-     "NEC : plus de 1,5 buts",
-     0.551
     ]
    }
   },
@@ -92206,8 +91731,11 @@
    "hc": "https://crests.football-data.org/5530.png",
    "ac": "https://crests.football-data.org/503.png",
    "i": 567368,
-   "st": "pre",
-   "sc": null,
+   "st": "fin",
+   "sc": [
+    2,
+    2
+   ],
    "e": {
     "s": [
      10.78,
@@ -92228,18 +91756,6 @@
     "r": [
      3.26,
      5.81
-    ]
-   },
-   "nip": {
-    "v": 2,
-    "p": [
-     "Tirs totaux : plus de 20,5",
-     0.688
-    ],
-    "k": 1.0,
-    "a": [
-     "Tirs totaux : moins de 24,5",
-     0.551
     ]
    }
   },
@@ -94813,8 +94329,11 @@
    "hc": "https://crests.football-data.org/682.png",
    "ac": "https://crests.football-data.org/674.png",
    "i": 558814,
-   "st": "pre",
-   "sc": null,
+   "st": "fin",
+   "sc": [
+    1,
+    2
+   ],
    "e": {
     "s": [
      14.77,
@@ -94835,18 +94354,6 @@
     "r": [
      5.76,
      4.45
-    ]
-   },
-   "nip": {
-    "v": 2,
-    "p": [
-     "Les deux marquent : oui",
-     0.688
-    ],
-    "k": 1.0,
-    "a": [
-     "Tirs totaux : moins de 28,5",
-     0.535
     ]
    }
   },
@@ -97593,11 +97100,8 @@
    "hc": "https://crests.football-data.org/548.png",
    "ac": "https://crests.football-data.org/532.png",
    "i": 559604,
-   "st": "fin",
-   "sc": [
-    2,
-    1
-   ],
+   "st": "pre",
+   "sc": null,
    "e": {
     "s": [
      16.99,
@@ -97618,6 +97122,18 @@
     "r": [
      5.63,
      3.52
+    ]
+   },
+   "nip": {
+    "v": 2,
+    "p": [
+     "Fautes : moins de 25,5",
+     0.714
+    ],
+    "k": 1.0,
+    "a": [
+     "Tirs totaux : plus de 25,5",
+     0.551
     ]
    }
   },
@@ -98537,11 +98053,8 @@
    "hc": "https://crests.football-data.org/546.png",
    "ac": "https://crests.football-data.org/533.png",
    "i": 559605,
-   "st": "fin",
-   "sc": [
-    0,
-    1
-   ],
+   "st": "pre",
+   "sc": null,
    "e": {
     "s": [
      19.02,
@@ -98562,6 +98075,18 @@
     "r": [
      6.46,
      3.72
+    ]
+   },
+   "nip": {
+    "v": 2,
+    "p": [
+     "Handicap RC Lens -0,5",
+     0.714
+    ],
+    "k": 1.0,
+    "a": [
+     "Fautes : plus de 26,5",
+     0.551
     ]
    }
   },
@@ -99473,11 +98998,8 @@
    "hc": "https://crests.football-data.org/576.png",
    "ac": "https://crests.football-data.org/525.png",
    "i": 559610,
-   "st": "fin",
-   "sc": [
-    0,
-    2
-   ],
+   "st": "pre",
+   "sc": null,
    "e": {
     "s": [
      14.8,
@@ -99498,6 +99020,18 @@
     "r": [
      5.12,
      3.46
+    ]
+   },
+   "nip": {
+    "v": 2,
+    "p": [
+     "Fautes : moins de 26,5",
+     0.714
+    ],
+    "k": 0.95,
+    "a": [
+     "Strasbourg : moins de 1,5 buts",
+     0.551
     ]
    }
   },
@@ -100202,11 +99736,8 @@
    "hc": "https://crests.football-data.org/1045.png",
    "ac": "https://crests.football-data.org/535.png",
    "i": 559611,
-   "st": "fin",
-   "sc": [
-    0,
-    0
-   ],
+   "st": "pre",
+   "sc": null,
    "e": {
     "s": [
      14.32,
@@ -100227,6 +99758,18 @@
     "r": [
      4.86,
      3.2
+    ]
+   },
+   "nip": {
+    "v": 2,
+    "p": [
+     "Moins de 3,5 buts",
+     0.688
+    ],
+    "k": 0.61,
+    "a": [
+     "Victoire Paris FC (V1)",
+     0.551
     ]
    }
   },
@@ -103035,11 +102578,8 @@
    "hc": "https://crests.football-data.org/402.png",
    "ac": "https://crests.football-data.org/65.png",
    "i": 560677,
-   "st": "fin",
-   "sc": [
-    1,
-    1
-   ],
+   "st": "pre",
+   "sc": null,
    "e": {
     "s": [
      10.75,
@@ -103060,6 +102600,18 @@
     "r": [
      3.99,
      6.08
+    ]
+   },
+   "nip": {
+    "v": 2,
+    "p": [
+     "Double chance : Brentford ou Man City",
+     0.688
+    ],
+    "k": 1.0,
+    "a": [
+     "Double chance : Brentford ou nul",
+     0.551
     ]
    }
   },
@@ -103979,11 +103531,8 @@
    "hc": "https://crests.football-data.org/81.png",
    "ac": "https://crests.football-data.org/558.png",
    "i": 564773,
-   "st": "fin",
-   "sc": [
-    4,
-    1
-   ],
+   "st": "pre",
+   "sc": null,
    "e": {
     "s": [
      20.41,
@@ -104004,6 +103553,18 @@
     "r": [
      6.56,
      2.18
+    ]
+   },
+   "nip": {
+    "v": 2,
+    "p": [
+     "Tirs totaux : plus de 23,5",
+     0.688
+    ],
+    "k": 1.0,
+    "a": [
+     "Plus de 3,5 buts",
+     0.551
     ]
    }
   },
@@ -104923,8 +104484,11 @@
    "hc": "https://crests.football-data.org/1920.png",
    "ac": "https://crests.football-data.org/684.png",
    "i": 558813,
-   "st": "pre",
-   "sc": null,
+   "st": "fin",
+   "sc": [
+    0,
+    0
+   ],
    "e": {
     "s": [
      15.75,
@@ -104945,18 +104509,6 @@
     "r": [
      5.07,
      5.75
-    ]
-   },
-   "nip": {
-    "v": 2,
-    "p": [
-     "Tirs totaux : plus de 25,5",
-     0.688
-    ],
-    "k": 1.0,
-    "a": [
-     "Tirs totaux : plus de 27,5",
-     0.551
     ]
    }
   },
@@ -106821,8 +106373,11 @@
    "hc": "https://crests.football-data.org/5613.png",
    "ac": "https://crests.football-data.org/712.png",
    "i": 567372,
-   "st": "pre",
-   "sc": null,
+   "st": "fin",
+   "sc": [
+    3,
+    2
+   ],
    "e": {
     "s": [
      14.73,
@@ -106843,18 +106398,6 @@
     "r": [
      6.2,
      2.3
-    ]
-   },
-   "nip": {
-    "v": 2,
-    "p": [
-     "Tirs cadrés : moins de 8,5",
-     0.71
-    ],
-    "k": 1.0,
-    "a": [
-     "Tirs totaux : moins de 23,5",
-     0.535
     ]
    }
   },
@@ -224868,7 +224411,7 @@
   "st. patricks": "https://r2.thesportsdb.com/images/media/team/badge/bbh2qc1788970563.png",
   "dundalk": "https://r2.thesportsdb.com/images/media/team/badge/uzyrla1770290793.png",
   "sao paulo": "https://r2.thesportsdb.com/images/media/team/badge/sxpupx1473538135.png",
-  "__intl": "sélections : 2 matchs ajoutés (uefa.nations: 0 matchs ; fifa.friendly: 2 matchs ; caf.nations: 0 matchs ; caf.nations_qual: 0 matchs ; fifa.world: 0 matchs ; fifa.worldq.caf: 0 matchs ; fifa.worldq.uefa: 0 matchs ; fifa.worldq.conmebol: 0 matchs ; fifa.worldq.afc: 0 matchs ; fifa.worldq.concacaf: 0 matchs ; uefa.euro: 0 matchs ; uefa.euroq: 0 matchs ; conmebol.america: 0 matchs ; concacaf.gold: 0 matchs ; concacaf.nations.league: 0 matchs ; afc.asian.cup: 0 matchs ; fifa.arab.cup: 0 matchs (erreur : HTTP Error 400: Bad Request) ; uefa.nations stats : aucun match terminé trouvé ; caf.nations stats : aucun match terminé trouvé) ; NIPER PRO v2 (2026-12-01) : 189 matchs",
+  "__intl": "sélections : 2 matchs ajoutés (uefa.nations: 0 matchs ; fifa.friendly: 2 matchs ; caf.nations: 0 matchs ; caf.nations_qual: 0 matchs ; fifa.world: 0 matchs ; fifa.worldq.caf: 0 matchs ; fifa.worldq.uefa: 0 matchs ; fifa.worldq.conmebol: 0 matchs ; fifa.worldq.afc: 0 matchs ; fifa.worldq.concacaf: 0 matchs ; uefa.euro: 0 matchs ; uefa.euroq: 0 matchs ; conmebol.america: 0 matchs ; concacaf.gold: 0 matchs ; concacaf.nations.league: 0 matchs ; afc.asian.cup: 0 matchs ; fifa.arab.cup: 0 matchs (erreur : HTTP Error 400: Bad Request) ; uefa.nations stats : aucun match terminé trouvé ; caf.nations stats : aucun match terminé trouvé) ; NIPER PRO v2 (2026-12-01) : 187 matchs",
   "japon": "https://flagcdn.com/w80/jp.png",
   "brésil": "https://flagcdn.com/w80/br.png",
   "kosovo": "https://flagcdn.com/w80/xk.png",
