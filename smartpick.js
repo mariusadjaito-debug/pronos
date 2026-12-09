@@ -16,7 +16,7 @@ const st0=document.createElement('style');st0.textContent=`
 .fm-bar{height:8px;border-radius:99px;background:rgba(255,255,255,.12);overflow:hidden}.fm-bar i{display:block;height:100%;border-radius:99px}
 .fm-cf{display:flex;gap:2px}.fm-cf i{width:7px;height:12px;border-radius:2px;background:rgba(255,255,255,.18)}.fm-cf i.on{background:#c4b5fd}
 .fm-open{display:flex;justify-content:space-between;align-items:center;margin-top:12px;padding-top:10px;border-top:1px solid var(--ln);font-weight:800}
-.pfbg{position:fixed;inset:0;z-index:-1;display:none;background:radial-gradient(120% 80% at 50% 0%,#16233f 0%,#070b14 62%,#03050a 100%)}body.pf .pfbg{display:block}#v-u{padding-bottom:150px}.nip-w{display:flex;flex-direction:column;align-items:flex-end}.nip-co{font-size:.72rem;opacity:.7}.nip-l{font-size:.72rem;color:#fbbf24;margin-left:8px}`;document.head.appendChild(st0);
+.pfbg{position:fixed;inset:0;z-index:-1;display:none;background:radial-gradient(120% 80% at 50% 0%,#16233f 0%,#070b14 62%,#03050a 100%)}body.pf .pfbg{display:block}#v-u{padding-bottom:150px}.ma-c{margin:12px 0}.ma-t{font-weight:800;letter-spacing:.06em;color:#c4b5fd;margin-bottom:10px;font-size:.8rem}.ma-g{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.ma-g small{display:block;opacity:.7;font-size:.7rem}.ma-g b{font-size:.95rem}.ma-n{font-size:.74rem;opacity:.75;margin-top:8px;line-height:1.4}.ma-tb{width:100%;border-collapse:collapse;font-size:.78rem}.ma-tb th{opacity:.65;text-align:left;font-weight:600;padding:4px 3px}.ma-tb td{padding:7px 3px;border-top:1px solid rgba(255,255,255,.1);vertical-align:top}.ma-tb small{display:block;opacity:.65;font-size:.68rem}.ma-up{color:#4ade80;font-weight:700}.ma-dn{color:#ff6b6b;font-weight:700}.ma-mu{color:#fbbf24;font-weight:700}.nip-w{display:flex;flex-direction:column;align-items:flex-end}.nip-co{font-size:.72rem;opacity:.7}.nip-l{font-size:.72rem;color:#fbbf24;margin-left:8px}`;document.head.appendChild(st0);
 const bg=document.createElement('div');bg.className='pfbg';document.body.appendChild(bg);
 const s0=window.show;if(typeof s0==='function')window.show=function(t){s0(t);document.body.classList.toggle('pf',t==='u')};
 const lvl=p=>p>=.8?['ok','Très sûr']:p>=.6?['lm','Sûr']:p>=.5?['mid','Modéré']:['bad','Faible'];
@@ -188,6 +188,28 @@ document.querySelectorAll('[data-pend]').forEach(root=>{const c=ctx(root);if(!c|
  persist(c.entry,{v:VER,n:d.n,f:d.f,s:stx?stx.innerHTML:''});root.removeAttribute('data-pend')});
 document.querySelectorAll('.stx:not([data-nip2])').forEach(x=>{const c=ctx(x);if(c){x.dataset.nip2='1';const sv=c.entry&&c.entry.nip&&!stale(c)?c.entry.nip:null;if(sv&&sv.s){x.innerHTML=sv.s;clean()}else statRows(x,c.m)}})}
 finally{busy=0}}
+/* onglet M.A : évolution et entraînement de NIPER PRO */
+let NS=null,NSt=0;
+const pcN=v=>v==null?'-':Math.round(v*100)+' %',vg=v=>String(v).replace('.',','),dmN=s=>{try{return new Date(s+'T12:00:00Z').toLocaleDateString('fr-FR',{day:'numeric',month:'short',timeZone:'UTC'})}catch(e){return s||'-'}};
+function maHTML(S){const M=S.modele||{},T=S.total||{},W=S.weeks||[],H=S.train||[];
+ const DEC={'adopté':['✔ adopté','ma-up'],'rejeté':['✘ rejeté','ma-dn'],'premier':['✔ premier','ma-up'],'reporté':['⏳ reporté','ma-mu']};
+ const bl=a=>a&&a[0]?`<b>${pcN(a[1]/a[0])}</b><small>${a[1]}/${a[0]} · annoncé ${pcN(a[2])}</small>`:'<small>-</small>';
+ const etoile=a=>a&&a[0]?`<b>${pcN(a[1]/a[0])}</b><small>${a[1]}/${a[0]}</small>`:'<small>-</small>';
+ let h='<h1 class="pgt">M.A</h1>';
+ h+=`<div class="card gl ma-c"><div class="ma-t">NIPER PRO · ÉVOLUTION</div><div class="ma-g"><div><small>Modèle actuel</small><b>${M.date?dmN(M.date):'-'}</b></div><div><small>Prochain entraînement</small><b>${S.suivant?dmN(S.suivant):'-'}</b></div><div><small>Qualité (AUC)</small><b>${M.auc!=null?vg(M.auc):'-'}</b></div></div><div class="ma-n">Un nouvel entraînement n'est adopté que s'il fait mieux que l'actuel sur des matchs récents jamais vus. Sinon il est rejeté et l'actuel est conservé.</div></div>`;
+ h+='<div class="card gl ma-c"><div class="ma-t">ENTRAÎNEMENTS</div>';
+ if(H.length)h+='<table class="ma-tb"><tr><th>Date</th><th>Décision</th><th>Perte (ancien → nouveau)</th><th>Matchs</th></tr>'+H.map(e=>{const d=DEC[e.decision]||[e.decision,''],a=e.ancien&&e.ancien.perte!=null?vg(e.ancien.perte):null,n=e.nouveau&&e.nouveau.perte!=null?vg(e.nouveau.perte):null;return `<tr><td>${dmN(e.date)}</td><td class="${d[1]}">${d[0]}</td><td>${a&&n?a+' → '+n:n||'-'}</td><td>${e.n||'-'}</td></tr>`}).join('')+'</table><div class="ma-n">Perte : plus elle est basse, mieux le modèle prévoit.</div>';
+ else h+='<div class="ma-n">Aucun entraînement enregistré pour le moment.</div>';
+ h+='</div><div class="card gl ma-c"><div class="ma-t">RÉSULTATS RÉELS PAR SEMAINE</div>';
+ if(W.length){h+='<table class="ma-tb"><tr><th>Semaine</th><th>Principal</th><th>Audacieux</th><th>⭐</th><th></th></tr>'+W.map((w,i)=>{const r=w.p&&w.p[0]?w.p[1]/w.p[0]:null,pr=W[i+1]&&W[i+1].p&&W[i+1].p[0]?W[i+1].p[1]/W[i+1].p[0]:null,ev=r==null||pr==null?'':r>pr+.005?'<span class="ma-up">↑</span>':r<pr-.005?'<span class="ma-dn">↓</span>':'=';return `<tr><td>${dmN(w.sem)}</td><td>${bl(w.p)}</td><td>${bl(w.u)}</td><td>${etoile(w.s)}</td><td>${ev}</td></tr>`}).join('')+`<tr><td><b>Total</b></td><td>${bl(T.p)}</td><td>${bl(T.u)}</td><td>${etoile(T.s)}</td><td></td></tr></table>`;
+  h+=`<div class="ma-n">Les résultats arrivent un à deux jours après les matchs. ${S.attente?S.attente+' pronostics en attente de résultat. ':''}Une semaine seule varie beaucoup : seul le total sur plusieurs semaines compte.</div>`}
+ else h+='<div class="ma-n">En attente des premiers résultats : ils apparaissent après la fin des matchs suivis par NIPER PRO.</div>';
+ return h+'</div>'}
+const maR=function(){const el=$('v-g');if(!el)return;const dessine=()=>{el.innerHTML=maHTML(NS)};
+ if(NS&&Date.now()-NSt<3e5){dessine();return}
+ if(!NS)el.innerHTML='<h1 class="pgt">M.A</h1><div class="empty"><div>▣</div>Chargement de NIPER PRO…</div>';
+ fetch('niper_stats.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(j=>{NS=j;NSt=Date.now();dessine()}).catch(()=>{if(!NS)el.innerHTML='<h1 class="pgt">M.A</h1><div class="empty"><div>▣</div>Les données de NIPER PRO arriveront après la prochaine mise à jour.</div>'})};
+renderMA=maR;setInterval(()=>{if(renderMA!==maR)renderMA=maR},800);
 const ob=new MutationObserver(()=>enh());
 function start(){ob.observe(document.body,{childList:true,subtree:true});enh()}
 if(document.readyState==='complete')setTimeout(start,300);else addEventListener('load',()=>setTimeout(start,300));

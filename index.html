@@ -124,7 +124,7 @@ nav i{font-style:normal;font-size:1.45rem;line-height:1}nav button[aria-current=
 <div id="list"></div>
 <div class="note" id="upd"></div>
 </section>
-<section id="v-a" hidden><h1 class="pgt">Analyses</h1><div class="meta">Tes matchs analysés, conservés 30 jours</div><div id="an"></div></section>
+<section id="v-a" hidden><h1 class="pgt">Analyses</h1><div class="meta">Tes matchs analysés, conservés 48 h</div><div id="an"></div></section>
 <section id="v-p" hidden><h1 class="pgt">Palmarès</h1><div class="empty"><div>🏆</div>Bientôt disponible.<br>Nous définirons ensemble sa fonction.</div></section>
 <section id="v-g" hidden><h1 class="pgt">M.A</h1><div class="empty"><div>▣</div>Bientôt disponible.<br>Nous définirons ensemble sa fonction.</div></section>
 <section id="v-u" hidden><h1 class="pgt">Profil</h1><div class="empty"><div>♙</div>Bientôt disponible.<br>Nous définirons ensemble sa fonction.</div></section>
@@ -173,7 +173,7 @@ return e<0?{s:'pre'}:e<150?{s:'live',est:1}:{s:'fin',est:1}};
 function mnText(o,m){if(o.raw==='PAUSED')return 'MT';
 if(o.mn!=null){const x=o.mn+(SCT?Math.floor((Date.now()/1000-SCT)/60):0);return x>90?"90+'":Math.max(1,x)+"'"}
 const e=elapsed(m);return e<45?Math.max(1,Math.ceil(e))+"'":e<48?"45+'":e<63?'MT':e<108?(46+Math.floor(e-63))+"'":"90+'"}
-const SK='pronos_analyses_v1',AK='pronos_arch_v1',LIFE=30*864e5,idOf=m=>[m.l,m.h,m.a,m.d].join('|');
+const SK='pronos_analyses_v1',AK='pronos_arch_v1',LIFE=48*36e5,idOf=m=>[m.l,m.h,m.a,m.d].join('|');
 const rd=()=>{try{return JSON.parse(localStorage.getItem(SK)||'[]').filter(e=>Date.now()-e.t<LIFE)}catch(e){return []}};
 const wr=a=>{try{localStorage.setItem(SK,JSON.stringify(a))}catch(e){}};
 const arch=()=>{try{return JSON.parse(localStorage.getItem(AK)||'[]')}catch(e){return []}};
@@ -227,10 +227,10 @@ if(rd().some(e=>e.id===id)){OPEN.add(id);box.innerHTML=ana(m);box.hidden=false;s
 BUSY.set(id,Date.now());b.disabled=true;sp.textContent='Analyse…';box.innerHTML=scan(id);box.hidden=false;if(!scanI)scanI=setInterval(scanTick,120);
 setTimeout(()=>{BUSY.delete(id);OPEN.add(id);save(m);const el=cardOf(id);
 if(el){const bx=el.querySelector('.ana'),bt=el.querySelector('.an');bx.innerHTML=ana(m);bx.hidden=false;bt.disabled=false;bt.querySelector('span').textContent='Masquer'}
-toast("Analyse enregistrée dans l'onglet Analyses · 30 jours")},ANALYSE_MS)}
+toast("Analyse enregistrée dans l'onglet Analyses · 48 h")},ANALYSE_MS)}
 function renderAn(){const a=rd();wr(a);
-$('an').innerHTML=a.length?a.map((e,i)=>{const m=e.m,[txt,top]=pk(m),left=Math.max(1,Math.ceil((LIFE-(Date.now()-e.t))/864e5));
-return `<article class="card gl"><div class="hd"><span>${m.l} · ${T(m.d)}</span><span>expire dans ${left} j</span></div><div class="vs"><div class="tm">${av(m.h,m.hc)}<span class="nm">${m.h}</span></div><div class="ct"><div class="pill v">VS</div></div><div class="tm">${av(m.a,m.ac)}<span class="nm">${m.a}</span></div></div><div class="pk"><div><small>Pronostic</small><strong>${txt}</strong></div>${chip(top)}</div><details><summary>Voir l'analyse complète</summary><div class="ana">${ana(m)}</div></details><button class="go" onclick="delAn(${i})">Supprimer</button></article>`}).join(''):`<div class="empty"><div>✨</div>Aucune analyse pour le moment.<br>Analyse un match depuis l'onglet Matchs : il sera conservé ici pendant 30 jours.</div>`}
+$('an').innerHTML=a.length?a.map((e,i)=>{const m=e.m,[txt,top]=pk(m),left=Math.max(1,Math.ceil((LIFE-(Date.now()-e.t))/36e5));
+return `<article class="card gl"><div class="hd"><span>${m.l} · ${T(m.d)}</span><span>expire dans ${left} h</span></div><div class="vs"><div class="tm">${av(m.h,m.hc)}<span class="nm">${m.h}</span></div><div class="ct"><div class="pill v">VS</div></div><div class="tm">${av(m.a,m.ac)}<span class="nm">${m.a}</span></div></div><div class="pk"><div><small>Pronostic</small><strong>${txt}</strong></div>${chip(top)}</div><details><summary>Voir l'analyse complète</summary><div class="ana">${ana(m)}</div></details><button class="go" onclick="delAn(${i})">Supprimer</button></article>`}).join(''):`<div class="empty"><div>✨</div>Aucune analyse pour le moment.<br>Analyse un match depuis l'onglet Matchs : il sera conservé ici pendant 48 h.</div>`}
 function delAn(i){const a=rd();a.splice(i,1);wr(a);renderAn()}
 function show(t){['m','a','p','g','u'].forEach(k=>$('v-'+k).hidden=k!==t);$('hdr').hidden=t!=='m';
 document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-current',String(b.dataset.t===t)));

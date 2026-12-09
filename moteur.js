@@ -154,7 +154,7 @@ else if(CPR)h+=CPR.n?cpCard(CPR):'<div class="empty">Aucun pronostic possible av
 el.innerHTML=h}
 function lvGo(i){const id=idOf(M[i]);if(BUSY.has(id))return;BUSY.set(id,Date.now());if(!scanI)scanI=setInterval(scanTick,120);renderMA();setTimeout(()=>{BUSY.delete(id);LV.add(id);renderMA()},ANALYSE_MS)}
 function cpGo(){if(CPT0)return;CPT0=Date.now();renderMA();const tm=setInterval(()=>{const p=Math.min(100,Math.round((Date.now()-CPT0)/ANALYSE_MS*100)),e=document.querySelector('#cpscan .pc'),s=document.querySelector('#cpscan .st2');if(e)e.textContent=p+'%';if(s)s.textContent=['Lecture des matchs sélectionnés…','Calcul des probabilités…','Choix du meilleur marché de chaque match…','Construction du coupon…'][Math.min(3,Math.floor(p/25))]},120);
-setTimeout(()=>{clearInterval(tm);CPT0=0;CPR=buildCp();if(CPR.n){const a=rd();a.unshift(CPR);wr(a);toast('Coupon enregistré dans l\'onglet Analyses · 30 jours')}renderMA()},ANALYSE_MS)}
+setTimeout(()=>{clearInterval(tm);CPT0=0;CPR=buildCp();if(CPR.n){const a=rd();a.unshift(CPR);wr(a);toast('Coupon enregistré dans l\'onglet Analyses · 48 h')}renderMA()},ANALYSE_MS)}
 
 /* ---------- mise en service (après chargement de m-adj.js) ---------- */
 function apply(){const oldSet=window.maSet;
