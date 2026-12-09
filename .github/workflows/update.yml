@@ -22,4 +22,5 @@ jobs:
           git config user.name "pronos-bot"
           git config user.email "pronos-bot@users.noreply.github.com"
           git add predictions.json
-          git diff --staged --quiet || (git commit -m "Mise à jour des pronostics" && git push)
+          git add niper_journal.json niper_stats.json || true
+          git diff --staged --quiet || (git commit -m "Mise à jour des pronostics" && git pull --rebase origin main && git push)
