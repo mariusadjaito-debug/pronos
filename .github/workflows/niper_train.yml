@@ -22,5 +22,5 @@ jobs:
         run: |
           git config user.name "pronos-bot"
           git config user.email "pronos-bot@users.noreply.github.com"
-          git add niper_model.json rapport11.txt
+          git add niper_model.json niper_history.json rapport11.txt
           git diff --staged --quiet || (git commit -m "NIPER PRO v2 : modèle et rapport" && git pull --rebase origin main && git push)
