@@ -93,19 +93,29 @@ def statistiques(slug, ev_id):
             v = next((vals[n] for n in noms if vals.get(n) is not None), None)
             if v is not None:
                 out[k] = (out[k] or 0) + v
-    return out
+    return nettoyer(out)
+
+
+def nettoyer(st):
+    """ESPN met des zéros quand il n'a pas de statistiques (petits championnats) : un zéro impossible n'est pas une vraie valeur."""
+    st = dict(st)
+    if st.get("s") == 0:
+        return {k: None for k in STATS}
+    for k in ("f", "r"):
+        if st.get(k) == 0:
+            st[k] = None
+    return st
 
 
 def a_verifier(now):
-    """Matchs suivis par NIPER PRO dont le coup d'envoi date de plus de 105 minutes (et de moins de 4 jours)."""
+    """Tous les matchs connus (avec ou sans pronostic NIPER PRO) dont le coup d'envoi date de plus de 105 minutes (et de moins de 4 jours)."""
     vus, res = {}, []
     for e in lire(JOURNAL, []):
         vus[e["k"]] = {"k": e["k"], "d": e["d"], "l": e.get("l"), "h": e["h"], "a": e["a"]}
     pred = lire(PREDICTIONS, {})
     for m in (pred.get("matches", []) if isinstance(pred, dict) else []):
-        if m.get("nip"):
-            k = f"{str(m['d'])[:10]}|{m['h']}|{m['a']}"
-            vus.setdefault(k, {"k": k, "d": m["d"], "l": m.get("l"), "h": m["h"], "a": m["a"]})
+        k = f"{str(m['d'])[:10]}|{m['h']}|{m['a']}"
+        vus.setdefault(k, {"k": k, "d": m["d"], "l": m.get("l"), "h": m["h"], "a": m["a"]})
     for e in vus.values():
         try:
             age = now - quand(e["d"])
@@ -119,6 +129,8 @@ def a_verifier(now):
 def run(now=None):
     now = now or datetime.now(timezone.utc)
     R = lire(RESULTATS, {}).get("r", {})
+    for v in R.values():
+        v.update(nettoyer({k: v.get(k) for k in STATS}))
     jours, diag = {}, {"ok": 0, "stats": 0, "absent": 0, "erreur": 0}
     for e in a_verifier(now):
         deja = R.get(e["k"])
