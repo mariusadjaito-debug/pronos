@@ -1,5 +1,5 @@
 """Suivi réel de NIPER PRO : journal des pronostics donnés, résultats une fois les matchs joués, bilan par semaine (niper_stats.json).
-Appelé à chaque mise à jour (predict5.py). Les résultats viennent des fichiers de résultats de football-data.co.uk : ils arrivent avec un ou deux jours de retard."""
+Appelé à chaque mise à jour (predict5.py). Les résultats viennent d'ESPN (niper_resultats.json, rapide) puis des fichiers de résultats de football-data.co.uk (un ou deux jours de retard)."""
 import json
 import os
 import re
@@ -7,7 +7,7 @@ from datetime import datetime, timedelta, timezone
 
 import predict as P
 
-JOURNAL, HISTORIQUE, STATS, MODELE = "niper_journal.json", "niper_history.json", "niper_stats.json", "niper_model.json"
+JOURNAL, HISTORIQUE, STATS, MODELE, RESULTATS = "niper_journal.json", "niper_history.json", "niper_stats.json", "niper_model.json", "niper_resultats.json"
 STAT = {"Tirs totaux": ("HS", "AS"), "Tirs cadrés": ("HST", "AST"), "Fautes": ("HF", "AF"), "Corn.": ("HC", "AC")}
 
 
@@ -122,16 +122,26 @@ def mettre_a_jour(out, hists, now):
         for d, r in hist:
             if P.num(r.get("FTHG")) is not None:
                 idx.setdefault((r["HomeTeam"], r["AwayTeam"]), []).append((d, r))
+    espn = lire(RESULTATS, {}).get("r", {})
     nouveaux = 0
     for e in J:
-        if e.get("r") is not None or coup_denvoi(e) + timedelta(hours=3) > now:
+        age = now - coup_denvoi(e)
+        r0 = e.get("r")
+        incomplet = r0 is not None and age < timedelta(days=7) and (r0.get("p") is None or (e.get("u") and r0.get("u") is None))
+        if (r0 is not None and not incomplet) or age < timedelta(hours=2):
             continue
         row = None
         for d, r in idx.get((e["h"], e["a"]), []):
             if abs((d.date() - coup_denvoi(e).date()).days) <= 2:
                 row = r
+        x = espn.get(e["k"])
+        if x:  # résultat rapide d'ESPN : score et statistiques (les valeurs manquantes sont complétées par les fichiers de résultats)
+            row = {"FTHG": x["g"][0], "FTAG": x["g"][1], "HS": x.get("s") if x.get("s") is not None else (row or {}).get("HS"), "AS": 0 if x.get("s") is not None else (row or {}).get("AS"),
+                   "HST": x.get("c") if x.get("c") is not None else (row or {}).get("HST"), "AST": 0 if x.get("c") is not None else (row or {}).get("AST"),
+                   "HF": x.get("f") if x.get("f") is not None else (row or {}).get("HF"), "AF": 0 if x.get("f") is not None else (row or {}).get("AF"),
+                   "HC": x.get("r") if x.get("r") is not None else (row or {}).get("HC"), "AC": 0 if x.get("r") is not None else (row or {}).get("AC")}
         if row is None:
-            if (now - coup_denvoi(e)).days > 14:
+            if age.days > 14:
                 e["r"] = {"p": None, "u": None}
             continue
         e["r"] = {"p": issue(e["p"][0], e["h"], e["a"], row), "u": issue(e["u"][0], e["h"], e["a"], row) if e.get("u") else None}
