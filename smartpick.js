@@ -16,7 +16,7 @@ const st0=document.createElement('style');st0.textContent=`
 .fm-bar{height:8px;border-radius:99px;background:rgba(255,255,255,.12);overflow:hidden}.fm-bar i{display:block;height:100%;border-radius:99px}
 .fm-cf{display:flex;gap:2px}.fm-cf i{width:7px;height:12px;border-radius:2px;background:rgba(255,255,255,.18)}.fm-cf i.on{background:#c4b5fd}
 .fm-open{display:flex;justify-content:space-between;align-items:center;margin-top:12px;padding-top:10px;border-top:1px solid var(--ln);font-weight:800}
-.pfbg{position:fixed;inset:0;z-index:-1;display:none;background:radial-gradient(120% 80% at 50% 0%,#16233f 0%,#070b14 62%,#03050a 100%)}body.pf .pfbg{display:block}#v-u{padding-bottom:150px}.ma-c{margin:12px 0}.ma-t{font-weight:800;letter-spacing:.06em;color:#c4b5fd;margin-bottom:10px;font-size:.8rem}.ma-g{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.ma-g small{display:block;opacity:.7;font-size:.7rem}.ma-g b{font-size:.95rem}.ma-n{font-size:.74rem;opacity:.75;margin-top:8px;line-height:1.4}.ma-tb{width:100%;border-collapse:collapse;font-size:.78rem}.ma-tb th{opacity:.65;text-align:left;font-weight:600;padding:4px 3px}.ma-tb td{padding:7px 3px;border-top:1px solid rgba(255,255,255,.1);vertical-align:top}.ma-tb small{display:block;opacity:.65;font-size:.68rem}.ma-up{color:#4ade80;font-weight:700}.ma-dn{color:#ff6b6b;font-weight:700}.ma-mu{color:#fbbf24;font-weight:700}.nip-w{display:flex;flex-direction:column;align-items:flex-end}.nip-co{font-size:.72rem;opacity:.7}.nip-l{font-size:.72rem;color:#fbbf24;margin-left:8px}`;document.head.appendChild(st0);
+.pfbg{position:fixed;inset:0;z-index:-1;display:none;background:radial-gradient(120% 80% at 50% 0%,#16233f 0%,#070b14 62%,#03050a 100%)}body.pf .pfbg{display:block}#v-u{padding-bottom:150px}.pill.fin{font-size:1.15rem;font-weight:800;letter-spacing:.04em}.fin-l{font-size:.65rem;opacity:.7;margin-top:4px;text-align:center}.ma-c{margin:12px 0}.ma-t{font-weight:800;letter-spacing:.06em;color:#c4b5fd;margin-bottom:10px;font-size:.8rem}.ma-g{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.ma-g small{display:block;opacity:.7;font-size:.7rem}.ma-g b{font-size:.95rem}.ma-n{font-size:.74rem;opacity:.75;margin-top:8px;line-height:1.4}.ma-tb{width:100%;border-collapse:collapse;font-size:.78rem}.ma-tb th{opacity:.65;text-align:left;font-weight:600;padding:4px 3px}.ma-tb td{padding:7px 3px;border-top:1px solid rgba(255,255,255,.1);vertical-align:top}.ma-tb small{display:block;opacity:.65;font-size:.68rem}.ma-up{color:#4ade80;font-weight:700}.ma-dn{color:#ff6b6b;font-weight:700}.ma-mu{color:#fbbf24;font-weight:700}.nip-w{display:flex;flex-direction:column;align-items:flex-end}.nip-co{font-size:.72rem;opacity:.7}.nip-l{font-size:.72rem;color:#fbbf24;margin-left:8px}`;document.head.appendChild(st0);
 const bg=document.createElement('div');bg.className='pfbg';document.body.appendChild(bg);
 const s0=window.show;if(typeof s0==='function')window.show=function(t){s0(t);document.body.classList.toggle('pf',t==='u')};
 const lvl=p=>p>=.8?['ok','Très sûr']:p>=.6?['lm','Sûr']:p>=.5?['mid','Modéré']:['bad','Faible'];
@@ -161,15 +161,27 @@ box.querySelectorAll('.sx:not(.h)').forEach(r=>{const ev=r.querySelector('.ev'),
 sortRows(box)}
 function sortRows(box){const rs=[...box.querySelectorAll('.sx:not(.h)')];if(rs.length<2)return;const par=rs[0].parentElement,anchor=rs[rs.length-1].nextSibling;
 rs.sort((a,b)=>(+b.dataset.pb||0)-(+a.dataset.pb||0));rs.forEach(r=>par.insertBefore(r,anchor))}
-function verdict(){document.querySelectorAll('.nip[data-cl=nip] .nip-r[data-t]:not([data-v])').forEach(r=>{const c=ctx(r);if(!c||!c.entry)return;const cur=M.find(x=>idOf(x)===c.entry.id);if(!cur)return;let o;try{o=stOf(cur)}catch(e){return}
- if(!o||o.s!=='fin'||o.est||!o.g||o.g[0]==null||o.g[1]==null)return;r.dataset.v='1';const h=hit(r.dataset.t,c.m,+o.g[0],+o.g[1]),b=r.querySelector('b');
- if(h===null){b.insertAdjacentHTML('afterend','<span class="nip-v" style="font-size:.7rem;opacity:.7">à vérifier</span>');return}
- b.insertAdjacentHTML('afterend','<span class="nip-v" style="font-weight:800;color:'+(h?'#4ade80':'#ff6b6b')+'">'+(h?'✔ réussi':'✘ perdu')+' · '+o.g[0]+'-'+o.g[1]+'</span>')})}
+/* ---------- vérification automatique après les matchs (buts et statistiques) ---------- */
+let RES={},RT='';
+const kRes=m=>String(m.d).slice(0,10)+'|'+m.h+'|'+m.a,STK={'Tirs totaux':'s','Tirs cadrés':'c','Fautes':'f','Corn.':'r'};
+function resOf(m){const R=RES[kRes(m)];let g=null;try{const cur=M.find(x=>idOf(x)===idOf(m)),o=cur&&stOf(cur);if(o&&o.s==='fin'&&!o.est&&o.g&&o.g[0]!=null&&o.g[1]!=null)g=[+o.g[0],+o.g[1]]}catch(e){}
+ if(!g&&R&&R.g)g=[+R.g[0],+R.g[1]];return g?{g,s:R&&R.s,c:R&&R.c,f:R&&R.f,r:R&&R.r}:null}
+function hitS(t,o){const r=t.match(/^(Tirs totaux|Tirs cadrés|Fautes|Corn\.) : (plus|moins) de ([\d,]+)$/);if(!r)return{};const v=o[STK[r[1]]];if(v==null)return{h:null};const l=fl(r[3]);return{h:r[2]==='plus'?v>l:v<l,v}}
+function verdict(){document.querySelectorAll('.nip[data-cl=nip] .nip-r[data-t]:not([data-v])').forEach(r=>{if(r.querySelector('.nip-v'))return;const c=ctx(r);if(!c||!c.m)return;const o=resOf(c.m);if(!o)return;
+ const t=r.dataset.t,x=hitS(t,o),b=r.querySelector('b');let h,det;
+ if('h' in x){h=x.h;det=x.v!=null?' · '+x.v:''}else{h=hit(t,c.m,o.g[0],o.g[1]);det=' · '+o.g[0]+'-'+o.g[1]}
+ if(h===null){b.insertAdjacentHTML('afterend','<span class="nip-v w" style="font-size:.7rem;opacity:.7">à vérifier</span>');return}
+ r.dataset.v='1';b.insertAdjacentHTML('afterend','<span class="nip-v" style="font-weight:800;color:'+(h?'#4ade80':'#ff6b6b')+'">'+(h?'✔ réussi':'✘ perdu')+det+'</span>')})}
+function anScores(){let L;try{L=rd()}catch(e){return}document.querySelectorAll('#an article.card').forEach(a=>{const bt=a.querySelector('button.go'),mm=bt&&/delAn\((\d+)\)/.exec(bt.getAttribute('onclick')||'');if(!mm)return;const e=L[+mm[1]];if(!e||!e.m)return;
+ const o=resOf(e.m),p=a.querySelector('.ct .pill');if(!p||!o)return;const t=o.g[0]+' - '+o.g[1];if(p.dataset.fin===t)return;p.dataset.fin=t;p.textContent=t;p.classList.add('fin');
+ if(!a.querySelector('.fin-l')){const d=document.createElement('div');d.className='fin-l';d.textContent='Match terminé';p.parentElement.appendChild(d)}})}
+function loadRes(){fetch('niper_resultats.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{if(d&&d.r&&d.t!==RT){RES=d.r;RT=d.t;document.querySelectorAll('.nip-v.w').forEach(x=>x.remove());enh()}}).catch(()=>{})}
+setTimeout(loadRes,1500);setInterval(loadRes,12e4);
 function clean(){document.querySelectorAll('.stp,.spb,.smpb,.smpmode,.alt2').forEach(e=>e.remove());
 document.querySelectorAll('.sx').forEach(r=>{const ev=r.querySelector('.ev');if(ev&&/hors-jeu/i.test(ev.textContent))r.remove()});
 document.querySelectorAll('.note').forEach(n=>{if(/^Lignes choisies d/.test(n.textContent)||n.textContent.startsWith('⭐ = pronostic'))n.remove()})}
 let busy=0;
-function enh(){if(busy)return;busy=1;try{clean();verdict();
+function enh(){if(busy)return;busy=1;try{clean();verdict();anScores();
 document.querySelectorAll('.ai:not(.nip)').forEach(a=>{const root=a.parentElement;if(!root||root.dataset.nipd||root.querySelector('.lvn'))return;const c=ctx(a);if(!c)return;root.dataset.nipd='1';const m=c.m,mk=c.key;
  const sr=[...root.querySelectorAll('.mr')].find(e=>/3 scores probables/.test(e.textContent));
  if(sr&&!(sr.nextElementSibling&&sr.nextElementSibling.dataset.fch)){const f=fourchette(m);if(f){const d0=document.createElement('div');d0.className='mr';d0.dataset.fch='1';d0.innerHTML='<span>Fourchette de buts</span><span>'+f+'</span>';sr.after(d0)}}
