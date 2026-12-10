@@ -99,10 +99,10 @@ def statistiques(slug, ev_id):
 def nettoyer(st):
     """ESPN met des zéros quand il n'a pas de statistiques (petits championnats) : un zéro impossible n'est pas une vraie valeur."""
     st = dict(st)
-    if st.get("s") == 0:
+    if st.get("s") is not None and st["s"] < 8:
         return {k: None for k in STATS}
-    for k in ("f", "r"):
-        if st.get(k) == 0:
+    for k, mini in (("f", 10), ("r", 2)):
+        if st.get(k) is not None and st[k] < mini:
             st[k] = None
     return st
 
