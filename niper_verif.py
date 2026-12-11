@@ -1,4 +1,5 @@
-"""Vérification rapide et automatique des pronostics de NIPER PRO après les matchs (python niper_verif.py, lancé toutes les 30 minutes par verif.yml).
+"""Vérification rapide et automatique des pronostics de NIPER PRO après les matchs (python niper_verif.py --boucle 13, lancé toutes les 15 minutes par verif.yml :
+chaque lancement surveille ESPN toutes les minutes pendant 13 minutes et publie les résultats dès qu'un match se termine).
 Pour chaque match suivi qui vient de se terminer, lit sur ESPN (flux public gratuit) le score final et les statistiques réelles
 (tirs, tirs cadrés, fautes, corners), et les écrit dans niper_resultats.json. L'application s'en sert pour afficher « réussi » ou « perdu »
 sous chaque pronostic (buts ET statistiques) et le score dans l'onglet Analyses. Aucun calcul de NIPER PRO n'est touché."""
@@ -11,7 +12,7 @@ from datetime import datetime, timedelta, timezone
 
 import predict as P
 
-JOURNAL, PREDICTIONS, RESULTATS = "niper_journal.json", "predictions.json", "niper_resultats.json"
+JOURNAL, PREDICTIONS, RESULTATS, CALENDRIER = "niper_journal.json", "predictions.json", "niper_resultats.json", "niper_calendrier.json"
 ESPN = "https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard?dates={day}"
 ESPN_SUMMARY = "https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/summary?event={id}"
 SLUGS = {"Ligue 1": "fra.1", "Premier League": "eng.1", "La Liga": "esp.1", "Serie A": "ita.1", "Bundesliga": "ger.1", "Championship": "eng.2",
@@ -97,7 +98,7 @@ def statistiques(slug, ev_id):
 
 
 def nettoyer(st):
-    """ESPN met des zéros quand il n'a pas de statistiques (petits championnats) : un zéro impossible n'est pas une vraie valeur."""
+    """ESPN met des zéros ou des totaux incomplets quand il n'a pas toutes les statistiques : moins de 8 tirs, 10 fautes ou 2 corners au total n'est pas une vraie valeur."""
     st = dict(st)
     if st.get("s") is not None and st["s"] < 8:
         return {k: None for k in STATS}
@@ -108,39 +109,51 @@ def nettoyer(st):
 
 
 def a_verifier(now):
-    """Tous les matchs connus (avec ou sans pronostic NIPER PRO) dont le coup d'envoi date de plus de 105 minutes (et de moins de 4 jours)."""
-    vus, res = {}, []
+    """Tous les matchs connus (calendrier mémorisé, journal NIPER PRO, predictions.json) dont le coup d'envoi date de plus de 95 minutes (et de moins de 4 jours).
+    Le calendrier mémorisé garde les matchs après leur coup d'envoi, quand ils disparaissent de predictions.json."""
+    vus = {e["k"]: e for e in lire(CALENDRIER, [])}
     for e in lire(JOURNAL, []):
-        vus[e["k"]] = {"k": e["k"], "d": e["d"], "l": e.get("l"), "h": e["h"], "a": e["a"]}
+        vus.setdefault(e["k"], {"k": e["k"], "d": e["d"], "l": e.get("l"), "h": e["h"], "a": e["a"]})
     pred = lire(PREDICTIONS, {})
     for m in (pred.get("matches", []) if isinstance(pred, dict) else []):
         k = f"{str(m['d'])[:10]}|{m['h']}|{m['a']}"
         vus.setdefault(k, {"k": k, "d": m["d"], "l": m.get("l"), "h": m["h"], "a": m["a"]})
+    gardes = []
     for e in vus.values():
         try:
-            age = now - quand(e["d"])
+            if now - quand(e["d"]) <= timedelta(days=6):
+                gardes.append({"k": e["k"], "d": e["d"], "l": e.get("l"), "h": e["h"], "a": e["a"]})
         except Exception:
             continue
-        if timedelta(minutes=105) <= age <= timedelta(days=4):
+    if gardes != lire(CALENDRIER, []):
+        open(CALENDRIER, "w", encoding="utf-8").write(json.dumps(gardes, ensure_ascii=False, separators=(",", ":")))
+    res = []
+    for e in gardes:
+        age = now - quand(e["d"])
+        if timedelta(minutes=95) <= age <= timedelta(days=4):
             res.append(e)
     return res
 
 
-def run(now=None):
+def run(now=None, lent=True, toujours=True):
+    """lent : regarder aussi les matchs terminés depuis plus de 12 heures (une fois sur dix en mode surveillance)."""
     now = now or datetime.now(timezone.utc)
     R = lire(RESULTATS, {}).get("r", {})
     for v in R.values():
         v.update(nettoyer({k: v.get(k) for k in STATS}))
+    avant = json.dumps(R, sort_keys=True)
     jours, diag = {}, {"ok": 0, "stats": 0, "absent": 0, "erreur": 0}
     for e in a_verifier(now):
-        deja = R.get(e["k"])
-        if deja and (all(deja.get(k) is not None for k in STATS) or (now - quand(e["d"])) > timedelta(hours=30)):
+        deja, age = R.get(e["k"]), now - quand(e["d"])
+        if deja and (all(deja.get(k) is not None for k in STATS) or age > timedelta(hours=30)):
+            continue
+        if not deja and age > timedelta(hours=12) and not lent:
             continue
         slug = SLUGS.get(e.get("l"))
         if slug is None:
             continue
         kick = quand(e["d"])
-        for off in (0, -1, 1):
+        for off in (0, -1):
             jours.setdefault((slug, (kick + timedelta(days=off)).strftime("%Y%m%d")), []).append(e)
     cache = {}
     for (slug, jour), liste in jours.items():
@@ -175,11 +188,46 @@ def run(now=None):
             diag["stats"] += 1 if all(v is not None for v in st.values()) else 0
     diag["absent"] = len({e["k"] for liste in jours.values() for e in liste if e["k"] not in R})
     R = {k: v for k, v in R.items() if (now - quand(k.split("|")[0] + "T00:00:00+00:00")).days <= 10}
-    ecrit = {"t": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "diag": diag, "r": R}
-    open(RESULTATS, "w", encoding="utf-8").write(json.dumps(ecrit, ensure_ascii=False, separators=(",", ":")))
-    print("vérification :", diag, "|", len(R), "résultats")
-    return diag
+    change = json.dumps(R, sort_keys=True) != avant or not os.path.exists(RESULTATS)
+    if change or toujours:
+        ecrit = {"t": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "diag": diag, "r": R}
+        open(RESULTATS, "w", encoding="utf-8").write(json.dumps(ecrit, ensure_ascii=False, separators=(",", ":")))
+    print(now.strftime("%H:%M:%S"), "vérification :", diag, "|", len(R), "résultats", "| NOUVEAU" if change else "")
+    return change
+
+
+def publier():
+    """Envoie les résultats sur GitHub (le site les affiche ensuite en une à deux minutes)."""
+    import subprocess
+    for c in (["git", "config", "user.name", "pronos-bot"], ["git", "config", "user.email", "pronos-bot@users.noreply.github.com"],
+              ["git", "add", RESULTATS, CALENDRIER]):
+        subprocess.run(c, check=False)
+    if subprocess.run(["git", "diff", "--staged", "--quiet"]).returncode != 0:
+        subprocess.run(["git", "commit", "-m", "Résultats des matchs terminés"], check=False)
+        subprocess.run(["git", "pull", "--rebase", "origin", "main"], check=False)
+        subprocess.run(["git", "push"], check=False)
+
+
+def boucle(minutes):
+    """Surveille ESPN toutes les minutes pendant quelques minutes, et publie dès qu'un résultat arrive."""
+    import time
+    fin, tour = time.time() + minutes * 60, 0
+    while True:
+        try:
+            if run(lent=(tour % 10 == 0), toujours=(tour == 0)):
+                publier()
+        except Exception as e:
+            print("erreur de vérification :", e)
+        tour += 1
+        if time.time() + 60 > fin:
+            break
+        time.sleep(60)
+    publier()
 
 
 if __name__ == "__main__":
-    run()
+    import sys
+    if "--boucle" in sys.argv:
+        boucle(float(sys.argv[sys.argv.index("--boucle") + 1]))
+    else:
+        run()
