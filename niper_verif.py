@@ -208,12 +208,20 @@ def publier():
         subprocess.run(["git", "push"], check=False)
 
 
+def actualiser():
+    """Récupère les dernières versions du dépôt (nouveaux matchs de predictions.json) sans perdre les résultats en cours."""
+    import subprocess
+    subprocess.run(["git", "pull", "--rebase", "--autostash", "origin", "main"], check=False)
+
+
 def boucle(minutes):
-    """Surveille ESPN toutes les minutes pendant quelques minutes, et publie dès qu'un résultat arrive."""
+    """Surveille ESPN toutes les minutes pendant plusieurs heures, et publie dès qu'un résultat arrive."""
     import time
     fin, tour = time.time() + minutes * 60, 0
     while True:
         try:
+            if tour and tour % 10 == 0:
+                actualiser()
             if run(lent=(tour % 10 == 0), toujours=(tour == 0)):
                 publier()
         except Exception as e:
