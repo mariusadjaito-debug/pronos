@@ -1,21 +1,26 @@
 name: Vérifier les pronostics des matchs terminés
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "11 * * * *"
   workflow_dispatch:
 concurrency:
   group: verif
   cancel-in-progress: false
 permissions:
   contents: write
+  actions: write
 jobs:
   verif:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Surveiller les matchs terminés (ESPN, chaque minute pendant 13 minutes)
-        run: python niper_verif.py --boucle 13
+      - name: Surveiller les matchs terminés (ESPN, chaque minute pendant 5 h 40)
+        run: python niper_verif.py --boucle 340
+      - name: Relancer la surveillance (sans attendre le planificateur de GitHub)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run verif.yml
