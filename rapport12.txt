@@ -1,0 +1,101 @@
+RAPPORT n°12 : DIAGNOSTIC DE NIPER PRO
+13/12/2026 23:22 UTC
+
+Pronostics vérifiés dans le journal : 224 (principal + audacieux), sur 112 matchs. « écart normal » = dans la marge du hasard.
+
+A1) Vue d'ensemble :
+   Principal                     :  112 pronostics | réel  70 % | annoncé  70 % | écart  -0 pts | écart normal
+   Audacieux                     :  112 pronostics | réel  53 % | annoncé  55 % | écart  -2 pts | écart normal
+   ⭐ (principal étoilé)          :   20 pronostics | réel  70 % | annoncé  71 % | écart  -1 pts | écart normal
+
+A2) Jour par jour (date du match) :
+   2026-12-09 principal          :    1 pronostics | réel 100 % | annoncé  71 % | écart +29 pts | échantillon petit
+   2026-12-09 audacieux          :    1 pronostics | réel   0 % | annoncé  54 % | écart -54 pts | échantillon petit
+   2026-12-10 principal          :    1 pronostics | réel   0 % | annoncé  71 % | écart -71 pts | échantillon petit
+   2026-12-10 audacieux          :    1 pronostics | réel   0 % | annoncé  55 % | écart -55 pts | échantillon petit
+   2026-12-11 principal          :   16 pronostics | réel  62 % | annoncé  70 % | écart  -8 pts | écart normal
+   2026-12-11 audacieux          :   16 pronostics | réel  38 % | annoncé  55 % | écart -17 pts | écart normal
+   2026-12-12 principal          :   94 pronostics | réel  71 % | annoncé  70 % | écart  +1 pts | écart normal
+   2026-12-12 audacieux          :   94 pronostics | réel  56 % | annoncé  55 % | écart  +1 pts | écart normal
+
+A3) Par type de pronostic (principal + audacieux) :
+   Buts                          :  114 pronostics | réel  66 % | annoncé  62 % | écart  +3 pts | écart normal
+   Tirs totaux                   :   55 pronostics | réel  49 % | annoncé  61 % | écart -12 pts | écart normal
+   Tirs cadrés                   :   18 pronostics | réel  56 % | annoncé  62 % | écart  -6 pts | écart normal
+   Fautes                        :   26 pronostics | réel  77 % | annoncé  64 % | écart +13 pts | écart normal
+   Corn.                         :   11 pronostics | réel  45 % | annoncé  70 % | écart -24 pts | échantillon petit
+
+A4) Grands championnats (les 8 de la clé) contre autres championnats :
+   Grands championnats           :   84 pronostics | réel  60 % | annoncé  63 % | écart  -3 pts | écart normal
+      Buts                       :   42 pronostics | réel  64 % | annoncé  62 % | écart  +2 pts | écart normal
+      Tirs totaux                :   21 pronostics | réel  57 % | annoncé  61 % | écart  -4 pts | écart normal
+      Tirs cadrés                :    5 pronostics | réel  60 % | annoncé  64 % | écart  -4 pts | échantillon petit
+      Fautes                     :   11 pronostics | réel  73 % | annoncé  63 % | écart  +9 pts | échantillon petit
+      Corn.                      :    5 pronostics | réel   0 % | annoncé  68 % | écart -68 pts | échantillon petit
+   Autres championnats           :  140 pronostics | réel  62 % | annoncé  63 % | écart  -0 pts | écart normal
+      Buts                       :   72 pronostics | réel  67 % | annoncé  63 % | écart  +4 pts | écart normal
+      Tirs totaux                :   34 pronostics | réel  44 % | annoncé  61 % | écart -17 pts | écart normal
+      Tirs cadrés                :   13 pronostics | réel  54 % | annoncé  61 % | écart  -7 pts | échantillon petit
+      Fautes                     :   15 pronostics | réel  80 % | annoncé  64 % | écart +16 pts | écart normal
+      Corn.                      :    6 pronostics | réel  83 % | annoncé  71 % | écart +12 pts | échantillon petit
+
+A5) Par championnat (au moins 8 pronostics) :
+   Belgique                      :   12 pronostics | réel  67 % | annoncé  63 % | écart  +4 pts | échantillon petit
+   Bundesliga                    :   10 pronostics | réel  70 % | annoncé  62 % | écart  +8 pts | échantillon petit
+   Bundesliga 2                  :   12 pronostics | réel  50 % | annoncé  63 % | écart -13 pts | échantillon petit
+   Championship                  :   22 pronostics | réel  50 % | annoncé  62 % | écart -12 pts | écart normal
+   La Liga                       :   12 pronostics | réel  42 % | annoncé  63 % | écart -21 pts | échantillon petit
+   La Liga 2                     :   12 pronostics | réel  67 % | annoncé  62 % | écart  +4 pts | échantillon petit
+   League One                    :   24 pronostics | réel  79 % | annoncé  63 % | écart +16 pts | écart normal
+   League Two                    :   24 pronostics | réel  54 % | annoncé  62 % | écart  -8 pts | écart normal
+   Ligue 1                       :   10 pronostics | réel  80 % | annoncé  62 % | écart +18 pts | échantillon petit
+   Ligue 2                       :   16 pronostics | réel  50 % | annoncé  63 % | écart -13 pts | écart normal
+   Premier League                :    8 pronostics | réel  62 % | annoncé  63 % | écart  -0 pts | échantillon petit
+   Primeira Liga                 :    8 pronostics | réel  62 % | annoncé  63 % | écart  -0 pts | échantillon petit
+   Serie A                       :    8 pronostics | réel  88 % | annoncé  62 % | écart +25 pts | échantillon petit
+   Serie B                       :   10 pronostics | réel  80 % | annoncé  62 % | écart +18 pts | échantillon petit
+   Turquie                       :    8 pronostics | réel  38 % | annoncé  62 % | écart -25 pts | échantillon petit
+   Écosse Championship           :   10 pronostics | réel  60 % | annoncé  63 % | écart  -3 pts | échantillon petit
+
+A6) Les deux derniers jours (2026-12-11, 2026-12-12) : pronostics perdus (valeur réelle ESPN / football-data) :
+   2026-12-11 La Liga: Elche-Sevilla FC | Double chance : Elche ou Sevilla FC (71 %) | score 0-0
+   2026-12-11 La Liga: Elche-Sevilla FC | Les deux marquent : oui (55 %) | score 0-0
+   2026-12-11 Championship: Bolton-Wrexham | Corn. : plus de 7,5 (71 %) | ESPN 7.0 | football-data -
+   2026-12-11 Championship: Bolton-Wrexham | Plus de 2,5 buts (55 %) | score 1-0
+   2026-12-11 Primeira Liga: Acad. Viseu-Arouca | Corn. : moins de 10,5 (71 %) | ESPN 14.0 | football-data -
+   2026-12-12 Championship: Preston NE-Middlesbrough | Fautes : moins de 20,5 (54 %) | ESPN 26.0 | football-data -
+   2026-12-12 Championship: QPR-Watford | Tirs totaux : moins de 27,5 (54 %) | ESPN 32.0 | football-data -
+   2026-12-12 Championship: Stoke-West Brom | Fautes : moins de 24,5 (52 %) | ESPN 26.0 | football-data -
+   2026-12-12 La Liga: Levante-Alavés | Moins de 3,5 buts (71 %) | score 3-3
+   2026-12-12 Bundesliga: SC Paderborn-Elversberg | Tirs cadrés : moins de 11,5 (71 %) | ESPN 13.0 | football-data -
+   2026-12-12 Bundesliga: Dortmund-Augsburg | Augsburg : moins de 1,5 buts (69 %) | score 4-2
+   2026-12-12 Bundesliga: 1. FC Köln-RB Leipzig | Tirs totaux : moins de 29,5 (55 %) | ESPN 46.0 | football-data -
+   2026-12-12 Premier League: Ipswich Town-Newcastle | Tirs totaux : plus de 26,5 (55 %) | ESPN 25.0 | football-data -
+   2026-12-12 Premier League: Fulham-Brentford | Double chance : Fulham ou nul (69 %) | score 0-2
+   2026-12-12 Premier League: Fulham-Brentford | Tirs totaux : moins de 27,5 (55 %) | ESPN 36.0 | football-data -
+   2026-12-12 Championship: West Ham-Bristol City | Handicap Bristol City +1,5 (69 %) | score 2-0
+   2026-12-12 Championship: Blackburn-Derby County | Fautes : moins de 22,5 (55 %) | ESPN 26.0 | football-data -
+   2026-12-12 Championship: Portsmouth-Birmingham | Corn. : plus de 7,5 (71 %) | ESPN 7.0 | football-data -
+   2026-12-12 Championship: Sheffield Utd-Burnley | Tirs totaux : plus de 24,5 (55 %) | ESPN 18.0 | football-data -
+   2026-12-12 Championship: Wolverhampton-Millwall | Wolverhampton : plus de 1,5 buts (55 %) | score 1-1
+   2026-12-12 Championship: Cardiff-Southampton | Handicap Southampton -0,5 (55 %) | score 4-1
+   2026-12-12 La Liga: Villarreal-Rayo Vallecano | Handicap Rayo Vallecano +1,5 (71 %) | score 2-0
+   2026-12-12 Eredivisie: Utrecht-Sittard | Tirs totaux : plus de 26,5 (71 %) | ESPN 12.0 | football-data -
+   2026-12-12 Primeira Liga: Estoril Praia-Santa Clara | Tirs cadrés : moins de 8,5 (55 %) | ESPN 9.0 | football-data -
+   2026-12-12 La Liga: Málaga-Barça | Corn. : plus de 9,5 (55 %) | ESPN 7.0 | football-data -
+   2026-12-12 Eredivisie: Heerenveen-Go Ahead | Tirs totaux : plus de 29,5 (71 %) | ESPN 26.0 | football-data -
+   2026-12-12 Eredivisie: Heerenveen-Go Ahead | Les deux marquent : oui (55 %) | score 3-0
+   2026-12-12 Primeira Liga: Marítimo-Rio Ave | Corn. : moins de 10,5 (71 %) | ESPN 12.0 | football-data -
+   2026-12-12 Ligue 1: Angers SCO-Strasbourg | Tirs totaux : plus de 26,5 (55 %) | ESPN 17.0 | football-data -
+   2026-12-12 Ligue 1: Brest-Troyes | Brest : plus de 1,5 buts (55 %) | score 0-1
+
+B1) ESPN contre football-data, mêmes matchs, mêmes statistiques (différence = ESPN moins football-data) :
+   Tirs totaux : 11 matchs | écart moyen +0.0 | écart absolu moyen 0.0 | identiques 100 % | à 2 près 100 % | corrélation 1.00
+   Tirs cadrés : 11 matchs | écart moyen +0.0 | écart absolu moyen 0.0 | identiques 100 % | à 2 près 100 % | corrélation 1.00
+   Fautes      : 11 matchs | écart moyen +0.0 | écart absolu moyen 0.0 | identiques 100 % | à 2 près 100 % | corrélation 1.00
+   Corners     : 11 matchs | écart moyen +0.0 | écart absolu moyen 0.0 | identiques 100 % | à 2 près 100 % | corrélation 1.00
+
+B2) Pronostics sur statistiques jugés avec les deux sources :
+   pas assez de pronostics comparables (les résultats de football-data arrivent un à deux jours plus tard)
+
+Lecture : si « TROP BAS » apparaît pour un type ou un championnat en A3, A4 ou A5, c'est là qu'est le problème. Si B1 montre de gros écarts (écart moyen loin de 0, peu d'identiques), les deux sources ne comptent pas pareil : le verdict est alors à corriger, pas NIPER PRO.
