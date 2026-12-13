@@ -1,0 +1,22 @@
+name: Rapport n°12 - diagnostic de NIPER PRO
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rapport:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Analyser les résultats réels de NIPER PRO
+        run: python niper_diagnostic.py
+      - name: Enregistrer le rapport
+        run: |
+          git config user.name "pronos-bot"
+          git config user.email "pronos-bot@users.noreply.github.com"
+          git add rapport12.txt
+          git diff --staged --quiet || (git commit -m "Rapport n°12" && git pull --rebase origin main && git push)
