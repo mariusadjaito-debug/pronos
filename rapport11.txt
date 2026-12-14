@@ -1,36 +1,4 @@
 RAPPORT n°11 : NIPER PRO v2 (modèle appris)
-13/12/2026 16:10 UTC
+14/12/2026 07:22 UTC
 
-Comparaison sur les 3068 pronostics de matchs joués depuis le 2026-12-01, que ni l'ancien ni le nouveau modèle n'avaient vus :
-   ancien modèle (2026-12-01) : perte 0.616 | erreur 0.2135 | AUC 0.6717
-   nouveau modèle (2026-12-13)   : perte 0.6137 | erreur 0.2125 | AUC 0.6715
-
-DÉCISION : ADOPTÉ - le nouveau modèle fait mieux que l'ancien sur des matchs récents jamais vus.
-
-Résultats du modèle retenu sur ces matchs récents :
-
-Le modèle dit-il vrai ? (annoncé / réel) :
-   moins de 50 % : 478 pronostics | annoncé 44.2 % | réel 39.5 %
-   50 à 60 %     : 579 pronostics | annoncé 56.1 % | réel 54.9 %
-   60 à 70 %     : 988 pronostics | annoncé 65.1 % | réel 65.4 %
-   70 à 80 %     : 742 pronostics | annoncé 74.6 % | réel 75.5 %
-   80 % et plus  : 281 pronostics | annoncé 83.6 % | réel 84.3 %
-
-Pronostic principal (un par match, probabilité du modèle de 58 à 71 %, cote juste 1,4 à 1,7) :
-   80 matchs | cote juste moyenne 1.45 | annoncé 68.9 % | RÉEL 75.0 %
-
-Pronostic audacieux (un par match, probabilité de 50 à 58 %, cote juste 1,7 à 2,0) :
-   80 matchs | cote juste moyenne 1.83 | annoncé 54.8 % | RÉEL 52.5 %
-
-⭐ Meilleurs pronostics de la journée (15 % des matchs de chaque jour, probabilité d'au moins 66 %) :
-   14 pronostics | cote juste moyenne 1.45 | annoncé 69.0 % | RÉEL 92.9 %
-
-Ce que le modèle juge le plus important :
-   logit p                     : +0.206
-   e10 B                       : +0.144
-   cote                        : +0.142
-   e30 A                       : +0.103
-   e10 A                       : +0.097
-   p                           : +0.090
-   confrontations              : +0.090
-   moyennes ok                 : +0.076
+DÉCISION : REPORTÉ - seulement 0 pronostics de matchs nouveaux depuis le 2026-12-13 : modèle actuel conservé.
