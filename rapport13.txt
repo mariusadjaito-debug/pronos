@@ -1,0 +1,25 @@
+RAPPORT n°13 : QU'EST-CE QUI AMÉLIORERAIT NIPER PRO ?
+15/12/2026 06:35 UTC
+
+Pronostics : 276499 dans 16 championnats (apprentissage 164900, calibration 54085, TEST sur des matchs plus récents jamais vus 57514) ; plus anciens : 78930.
+Championnats : Belgique, Bundesliga, Bundesliga 2, Championship, Eredivisie, La Liga, La Liga 2, League One, League Two, Ligue 1, Ligue 2, Premier League, Primeira Liga, Serie A, Serie B, Turquie
+Dont championnats avec cotes de bookmakers : 100 % des pronostics.
+
+1) Qualité sur les matchs jamais vus (perte et erreur : plus bas = meilleur ; AUC : plus haut = meilleur) :
+   variante                                      | tous les matchs        | grands championnats    | autres championnats
+   V0 modèle actuel (8 grands championnats)      | perte 0.6256 AUC 0.644 | perte 0.6208 AUC 0.648 | perte 0.6302 AUC 0.639   (gain sur V0 : +0.0000)
+   V1 + les 14 autres championnats               | perte 0.6248 AUC 0.645 | perte 0.6201 AUC 0.650 | perte 0.6293 AUC 0.640   (gain sur V0 : +0.0008)
+   V2 V1 + le championnat                        | perte 0.6249 AUC 0.645 | perte 0.6201 AUC 0.650 | perte 0.6294 AUC 0.640   (gain sur V0 : +0.0007)
+   V3 V2 + cotes des bookmakers                  | perte 0.6243 AUC 0.647 | perte 0.6194 AUC 0.651 | perte 0.6290 AUC 0.642   (gain sur V0 : +0.0013)
+   V4 V3 + modèle plus puissant (arbres)         | perte 0.6221 AUC 0.650 | perte 0.6173 AUC 0.655 | perte 0.6268 AUC 0.646   (gain sur V0 : +0.0035)
+   V5 V1 + deux périodes plus anciennes          | perte 0.6260 AUC 0.642 | perte 0.6214 AUC 0.647 | perte 0.6304 AUC 0.637   (gain sur V0 : -0.0004)
+
+2) Un seul pronostic par match, probabilité du modèle de 58 à 71 % (cote juste 1,4 à 1,7) : nombre de matchs / annoncé / RÉEL :
+   V0 modèle actuel (8 grands championnats)      | tous 1494 : 69 % / 72.7 % | grands 738 : 72.5 % | autres 756 : 72.9 %
+   V1 + les 14 autres championnats               | tous 1494 : 70 % / 74.2 % | grands 738 : 74.5 % | autres 756 : 73.9 %
+   V2 V1 + le championnat                        | tous 1494 : 71 % / 72.9 % | grands 738 : 73.3 % | autres 756 : 72.5 %
+   V3 V2 + cotes des bookmakers                  | tous 1494 : 68 % / 70.5 % | grands 738 : 69.6 % | autres 756 : 71.3 %
+   V4 V3 + modèle plus puissant (arbres)         | tous 1494 : 71 % / 73.2 % | grands 738 : 72.4 % | autres 756 : 73.9 %
+   V5 V1 + deux périodes plus anciennes          | tous 1494 : 70 % / 72.2 % | grands 738 : 71.8 % | autres 756 : 72.5 %
+
+Lecture : une variante est meilleure si sa perte baisse (gain positif sur V0) ET si son RÉEL du point 2 ne baisse pas. Un gain inférieur à 0,001 est du bruit.
