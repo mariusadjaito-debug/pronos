@@ -95,7 +95,7 @@ def bilan(J, now):
     mise = lambda v: {"p": [v["p"][0], v["p"][1], round(v["p"][2] / v["p"][0], 3) if v["p"][0] else None],
                       "u": [v["u"][0], v["u"][1], round(v["u"][2] / v["u"][0], 3) if v["u"][0] else None], "s": v["s"]}
     modele = lire(MODELE, {})
-    suivant = (now.replace(day=1) + timedelta(days=32)).replace(day=1).strftime("%Y-%m-%d")
+    suivant = (now + timedelta(days=(7 - now.weekday()) % 7 or 7)).strftime("%Y-%m-%d")  # chaque lundi
     return {"maj": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "modele": {"date": modele.get("date"), "auc": (modele.get("test") or {}).get("auc"), "perte": (modele.get("test") or {}).get("perte")},
             "suivant": suivant, "train": lire(HISTORIQUE, [])[-10:][::-1],
             "weeks": [dict(sem=k, **mise(v)) for k, v in sorted(sem.items(), reverse=True)[:12]], "total": mise(tot),
