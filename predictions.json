@@ -1,963 +1,6 @@
 {
- "updated": "18/12/2026 14:29 UTC",
+ "updated": "18/12/2026 20:13 UTC",
  "matches": [
-  {
-   "l": "Grèce",
-   "h": "Atromitos",
-   "a": "AEK",
-   "d": "2026-12-16T17:00:00Z",
-   "x": 0.74,
-   "y": 1.88,
-   "f": {
-    "fh": "NNDDD",
-    "fa": "DVVVV",
-    "h2": [
-     0,
-     1,
-     3,
-     4
-    ],
-    "at": [
-     0.95,
-     1.62
-    ],
-    "df": [
-     1.1,
-     0.53
-    ],
-    "n": [
-     10,
-     10
-    ],
-    "nm": [
-     82,
-     77
-    ]
-   },
-   "z": {
-    "gh": [
-     [
-      3,
-      2
-     ],
-     [
-      2,
-      1
-     ],
-     [
-      1,
-      2
-     ],
-     [
-      6,
-      0
-     ],
-     [
-      1,
-      2
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      1,
-      2
-     ],
-     [
-      3,
-      0
-     ],
-     [
-      0,
-      4
-     ],
-     [
-      1,
-      2
-     ]
-    ],
-    "ga": [
-     [
-      2,
-      2
-     ],
-     [
-      2,
-      2
-     ],
-     [
-      1,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      2,
-      1
-     ],
-     [
-      0,
-      2
-     ],
-     [
-      1,
-      0
-     ]
-    ],
-    "hm": [
-     [
-      0,
-      1
-     ],
-     [
-      1,
-      2
-     ],
-     [
-      1,
-      4
-     ],
-     [
-      2,
-      2
-     ]
-    ],
-    "s": [
-     [
-      28,
-      26,
-      20,
-      20,
-      30,
-      22,
-      20,
-      17,
-      22,
-      33
-     ],
-     [
-      23,
-      26,
-      13,
-      23,
-      28,
-      23,
-      34,
-      23,
-      31,
-      22
-     ]
-    ],
-    "c": [
-     [
-      11,
-      12,
-      7,
-      9,
-      7,
-      5,
-      8,
-      8,
-      8,
-      11
-     ],
-     [
-      9,
-      12,
-      2,
-      9,
-      8,
-      8,
-      8,
-      6,
-      5,
-      4
-     ]
-    ],
-    "f": [
-     [
-      21,
-      25,
-      32,
-      25,
-      37,
-      31,
-      41,
-      45,
-      36,
-      32
-     ],
-     [
-      38,
-      37,
-      28,
-      32,
-      22,
-      34,
-      29,
-      34,
-      29,
-      35
-     ]
-    ],
-    "k": [
-     [
-      7,
-      2,
-      4,
-      0,
-      2,
-      8,
-      8,
-      8,
-      2,
-      4
-     ],
-     [
-      9,
-      4,
-      3,
-      8,
-      4,
-      8,
-      3,
-      7,
-      6,
-      1
-     ]
-    ],
-    "r": [
-     [
-      6,
-      15,
-      7,
-      7,
-      8,
-      10,
-      5,
-      3,
-      6,
-      16
-     ],
-     [
-      8,
-      8,
-      8,
-      9,
-      13,
-      3,
-      12,
-      8,
-      12,
-      10
-     ]
-    ],
-    "th": [
-     [
-      2,
-      2
-     ],
-     [
-      2,
-      1
-     ],
-     [
-      1,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      2,
-      2
-     ],
-     [
-      0,
-      1
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      3,
-      2
-     ],
-     [
-      4,
-      0
-     ],
-     [
-      2,
-      1
-     ],
-     [
-      2,
-      4
-     ],
-     [
-      1,
-      2
-     ],
-     [
-      3,
-      0
-     ],
-     [
-      1,
-      2
-     ],
-     [
-      6,
-      0
-     ],
-     [
-      0,
-      1
-     ],
-     [
-      1,
-      2
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      1,
-      2
-     ],
-     [
-      1,
-      2
-     ],
-     [
-      1,
-      3
-     ],
-     [
-      3,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      0,
-      4
-     ],
-     [
-      1,
-      2
-     ],
-     [
-      1,
-      2
-     ],
-     [
-      0,
-      3
-     ]
-    ],
-    "ts": {
-     "s": [
-      [
-       21,
-       23,
-       15,
-       18,
-       26,
-       23,
-       19,
-       18,
-       28,
-       22,
-       26,
-       24,
-       20,
-       20,
-       25,
-       20,
-       34,
-       30,
-       22,
-       20,
-       20,
-       20,
-       21,
-       17,
-       17,
-       26,
-       22,
-       17,
-       33,
-       7
-      ],
-      [
-       18,
-       24,
-       24,
-       20,
-       23,
-       20,
-       21,
-       23,
-       29,
-       26,
-       26,
-       13,
-       28,
-       23,
-       27,
-       28,
-       24,
-       31,
-       23,
-       28,
-       34,
-       23,
-       23,
-       34,
-       31,
-       23,
-       22,
-       37,
-       30,
-       7
-      ]
-     ],
-     "c": [
-      [
-       8,
-       7,
-       7,
-       4,
-       12,
-       7,
-       7,
-       4,
-       11,
-       8,
-       12,
-       12,
-       7,
-       9,
-       11,
-       9,
-       11,
-       7,
-       5,
-       6,
-       8,
-       11,
-       7,
-       8,
-       2,
-       6,
-       8,
-       8,
-       11,
-       33
-      ],
-      [
-       6,
-       8,
-       4,
-       10,
-       7,
-       2,
-       6,
-       9,
-       10,
-       12,
-       9,
-       2,
-       6,
-       9,
-       9,
-       8,
-       9,
-       12,
-       8,
-       12,
-       8,
-       6,
-       7,
-       15,
-       5,
-       7,
-       4,
-       14,
-       11,
-       33
-      ]
-     ],
-     "f": [
-      [
-       34,
-       32,
-       34,
-       35,
-       37,
-       42,
-       29,
-       35,
-       21,
-       22,
-       25,
-       31,
-       32,
-       24,
-       32,
-       25,
-       28,
-       37,
-       31,
-       38,
-       41,
-       23,
-       36,
-       45,
-       32,
-       32,
-       36,
-       39,
-       32,
-       6
-      ],
-      [
-       27,
-       30,
-       26,
-       35,
-       22,
-       24,
-       37,
-       38,
-       27,
-       37,
-       32,
-       28,
-       37,
-       32,
-       27,
-       22,
-       31,
-       36,
-       34,
-       33,
-       29,
-       34,
-       25,
-       30,
-       29,
-       22,
-       35,
-       32,
-       24,
-       6
-      ]
-     ],
-     "k": [
-      [
-       7,
-       3,
-       8,
-       4,
-       4,
-       7,
-       4,
-       9,
-       7,
-       6,
-       2,
-       4,
-       4,
-       1,
-       5,
-       0,
-       10,
-       2,
-       8,
-       8,
-       8,
-       3,
-       5,
-       8,
-       6,
-       9,
-       2,
-       7,
-       4,
-       10.6
-      ],
-      [
-       5,
-       2,
-       6,
-       8,
-       8,
-       8,
-       5,
-       9,
-       5,
-       4,
-       5,
-       3,
-       4,
-       8,
-       7,
-       4,
-       6,
-       1,
-       8,
-       2,
-       3,
-       7,
-       4,
-       3,
-       6,
-       4,
-       1,
-       6,
-       4,
-       10.6
-      ]
-     ],
-     "r": [
-      [
-       7,
-       12,
-       4,
-       10,
-       8,
-       7,
-       13,
-       6,
-       6,
-       13,
-       15,
-       8,
-       7,
-       14,
-       9,
-       7,
-       18,
-       8,
-       10,
-       1,
-       5,
-       7,
-       6,
-       3,
-       14,
-       4,
-       6,
-       8,
-       16,
-       2
-      ],
-      [
-       11,
-       5,
-       18,
-       4,
-       9,
-       12,
-       6,
-       8,
-       10,
-       8,
-       8,
-       8,
-       9,
-       9,
-       9,
-       13,
-       7,
-       7,
-       3,
-       4,
-       12,
-       8,
-       13,
-       12,
-       12,
-       16,
-       10,
-       8,
-       11,
-       2
-      ]
-     ]
-    },
-    "ta": [
-     [
-      1,
-      1
-     ],
-     [
-      4,
-      0
-     ],
-     [
-      1,
-      0
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      4,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      4,
-      0
-     ],
-     [
-      2,
-      2
-     ],
-     [
-      1,
-      0
-     ],
-     [
-      2,
-      2
-     ],
-     [
-      3,
-      0
-     ],
-     [
-      1,
-      0
-     ],
-     [
-      3,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      2,
-      1
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      4,
-      0
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      5,
-      0
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      2,
-      1
-     ],
-     [
-      3,
-      0
-     ],
-     [
-      5,
-      0
-     ],
-     [
-      0,
-      2
-     ],
-     [
-      2,
-      1
-     ],
-     [
-      1,
-      0
-     ],
-     [
-      3,
-      2
-     ],
-     [
-      4,
-      0
-     ],
-     [
-      3,
-      0
-     ]
-    ],
-    "sx": {
-     "h": {
-      "gf": [
-       1.4,
-       1.4
-      ],
-      "sh": [
-       10.67,
-       11.13
-      ],
-      "st": [
-       4.03,
-       4.83
-      ],
-      "fl": [
-       15.27,
-       16.27
-      ],
-      "yc": [
-       2.43,
-       2.43
-      ],
-      "cn": [
-       4.13,
-       4.33
-      ],
-      "xg": [
-       1.58,
-       1.81
-      ]
-     },
-     "a": {
-      "gf": [
-       2.17,
-       0.57
-      ],
-      "sh": [
-       15.23,
-       9.53
-      ],
-      "st": [
-       5.7,
-       3.23
-      ],
-      "fl": [
-       15.47,
-       13.9
-      ],
-      "yc": [
-       2.33,
-       2.23
-      ],
-      "cn": [
-       5.5,
-       3.57
-      ],
-      "xg": [
-       2.24,
-       1.32
-      ]
-     },
-     "la": {
-      "gf": 1.3,
-      "sh": 11.95,
-      "st": 4.06,
-      "fl": 14.78,
-      "yc": 2.44,
-      "cn": 4.41
-     }
-    }
-   },
-   "hc": "https://r2.thesportsdb.com/images/media/team/badge/adh2j01602774237.png",
-   "ac": null,
-   "i": null,
-   "st": "fin",
-   "sc": [
-    0,
-    3
-   ],
-   "e": {
-    "s": [
-     10.12,
-     13.59
-    ],
-    "c": [
-     2.95,
-     5.03
-    ],
-    "f": [
-     14.82,
-     18.23
-    ],
-    "k": [
-     1.98,
-     2.71
-    ],
-    "r": [
-     3.61,
-     5.19
-    ]
-   },
-   "nip": {
-    "v": 2,
-    "p": [
-     "AEK : moins de 2,5 buts",
-     0.705
-    ],
-    "k": 1.0,
-    "a": [
-     "Corn. : moins de 9,5",
-     0.535
-    ],
-    "s": 1
-   }
-  },
   {
    "l": "League Two",
    "h": "Crewe",
@@ -4069,8 +3112,7 @@
     "a": [
      "Tirs totaux : moins de 28,5",
      0.573
-    ],
-    "s": 1
+    ]
    }
   },
   {
@@ -4819,8 +3861,11 @@
    "hc": "https://crests.football-data.org/470.png",
    "ac": "https://crests.football-data.org/110.png",
    "i": 558482,
-   "st": "pre",
-   "sc": null,
+   "st": "fin",
+   "sc": [
+    2,
+    6
+   ],
    "e": {
     "s": [
      19.67,
@@ -4841,18 +3886,6 @@
     "r": [
      7.28,
      5.3
-    ]
-   },
-   "nip": {
-    "v": 2,
-    "p": [
-     "Tirs cadrés : plus de 9,5",
-     0.705
-    ],
-    "k": 0.7,
-    "a": [
-     "Double chance : Frosinone ou nul",
-     0.573
     ]
    }
   },
@@ -7670,8 +6703,11 @@
    "hc": "https://crests.football-data.org/1912.png",
    "ac": "https://crests.football-data.org/672.png",
    "i": 558794,
-   "st": "pre",
-   "sc": null,
+   "st": "live",
+   "sc": [
+    2,
+    0
+   ],
    "e": {
     "s": [
      18.46,
@@ -7692,18 +6728,6 @@
     "r": [
      6.22,
      3.8
-    ]
-   },
-   "nip": {
-    "v": 2,
-    "p": [
-     "Handicap Willem II +1,5",
-     0.705
-    ],
-    "k": 0.85,
-    "a": [
-     "Tirs totaux : plus de 28,5",
-     0.573
     ]
    }
   },
@@ -8623,8 +7647,11 @@
    "hc": "https://crests.football-data.org/5.png",
    "ac": "https://crests.football-data.org/12.png",
    "i": 565894,
-   "st": "pre",
-   "sc": null,
+   "st": "live",
+   "sc": [
+    1,
+    0
+   ],
    "e": {
     "s": [
      21.83,
@@ -8645,18 +7672,6 @@
     "r": [
      7.81,
      2.83
-    ]
-   },
-   "nip": {
-    "v": 2,
-    "p": [
-     "Tirs cadrés : plus de 9,5",
-     0.713
-    ],
-    "k": 1.0,
-    "a": [
-     "Tirs cadrés : moins de 11,5",
-     0.502
     ]
    }
   },
@@ -11363,8 +10378,11 @@
    "hc": "https://crests.football-data.org/5890.png",
    "ac": "https://crests.football-data.org/108.png",
    "i": 558486,
-   "st": "pre",
-   "sc": null,
+   "st": "live",
+   "sc": [
+    0,
+    2
+   ],
    "e": {
     "s": [
      10.02,
@@ -11385,18 +10403,6 @@
     "r": [
      3.58,
      5.68
-    ]
-   },
-   "nip": {
-    "v": 2,
-    "p": [
-     "Tirs totaux : moins de 30,5",
-     0.713
-    ],
-    "k": 1.0,
-    "a": [
-     "Tirs cadrés : moins de 10,5",
-     0.573
     ]
    }
   },
@@ -15103,8 +14109,11 @@
    "hc": "https://crests.football-data.org/74.png",
    "ac": "https://crests.football-data.org/356.png",
    "i": 562021,
-   "st": "pre",
-   "sc": null,
+   "st": "live",
+   "sc": [
+    1,
+    0
+   ],
    "e": {
     "s": [
      14.14,
@@ -15125,18 +14134,6 @@
     "r": [
      6.88,
      3.96
-    ]
-   },
-   "nip": {
-    "v": 2,
-    "p": [
-     "Plus de 1,5 buts",
-     0.705
-    ],
-    "k": 1.0,
-    "a": [
-     "Double chance : nul ou Sheffield Utd",
-     0.573
     ]
    }
   },
@@ -175375,7 +174372,7 @@
   "st. patricks": "https://r2.thesportsdb.com/images/media/team/badge/bbh2qc1788970563.png",
   "dundalk": "https://r2.thesportsdb.com/images/media/team/badge/uzyrla1770290793.png",
   "sao paulo": "https://r2.thesportsdb.com/images/media/team/badge/sxpupx1473538135.png",
-  "__intl": "sélections : aucun match (uefa.nations: 0 matchs ; fifa.friendly: 0 matchs ; caf.nations: 0 matchs ; caf.nations_qual: 0 matchs ; fifa.world: 0 matchs ; fifa.worldq.caf: 0 matchs ; fifa.worldq.uefa: 0 matchs ; fifa.worldq.conmebol: 0 matchs ; fifa.worldq.afc: 0 matchs ; fifa.worldq.concacaf: 0 matchs ; uefa.euro: 0 matchs ; uefa.euroq: 0 matchs ; conmebol.america: 0 matchs ; concacaf.gold: 0 matchs ; concacaf.nations.league: 0 matchs ; afc.asian.cup: 0 matchs ; fifa.arab.cup: 0 matchs (erreur : HTTP Error 400: Bad Request) ; uefa.nations stats : aucun match terminé trouvé ; caf.nations stats : aucun match terminé trouvé) ; NIPER PRO v2 (2026-12-17) : 181 matchs ; suivi : 0 résultats ajoutés, 379 pronostics au journal ; calendrier ESPN : 3 matchs ajoutés",
+  "__intl": "sélections : aucun match (uefa.nations: 0 matchs ; fifa.friendly: 0 matchs ; caf.nations: 0 matchs ; caf.nations_qual: 0 matchs ; fifa.world: 0 matchs ; fifa.worldq.caf: 0 matchs ; fifa.worldq.uefa: 0 matchs ; fifa.worldq.conmebol: 0 matchs ; fifa.worldq.afc: 0 matchs ; fifa.worldq.concacaf: 0 matchs ; uefa.euro: 0 matchs ; uefa.euroq: 0 matchs ; conmebol.america: 0 matchs ; concacaf.gold: 0 matchs ; concacaf.nations.league: 0 matchs ; afc.asian.cup: 0 matchs ; fifa.arab.cup: 0 matchs (erreur : HTTP Error 400: Bad Request) ; uefa.nations stats : aucun match terminé trouvé ; caf.nations stats : aucun match terminé trouvé) ; NIPER PRO v2 (2026-12-17) : 176 matchs ; suivi : 5 résultats ajoutés, 379 pronostics au journal ; calendrier ESPN : 3 matchs ajoutés",
   "japon": "https://flagcdn.com/w80/jp.png",
   "brésil": "https://flagcdn.com/w80/br.png",
   "kosovo": "https://flagcdn.com/w80/xk.png",
