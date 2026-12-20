@@ -1,5 +1,5 @@
 RAPPORT n°11 : NIPER PRO v2 (modèle appris)
-20/12/2026 11:23 UTC
+20/12/2026 21:51 UTC
 
 Pronostics : 137019 (apprentissage 82092, calibration 27270, test sur des matchs plus récents jamais vus 27657). Modèle publié : niper_model.json
 
