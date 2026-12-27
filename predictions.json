@@ -1,5 +1,5 @@
 {
- "updated": "27/12/2026 01:05 UTC",
+ "updated": "27/12/2026 07:57 UTC",
  "matches": [
   {
    "l": "Premier League",
@@ -909,8 +909,11 @@
    "hc": "https://crests.football-data.org/58.png",
    "ac": "https://crests.football-data.org/341.png",
    "i": 560702,
-   "st": "pre",
-   "sc": null,
+   "st": "fin",
+   "sc": [
+    2,
+    0
+   ],
    "e": {
     "s": [
      13.93,
@@ -932,19 +935,6 @@
      5.34,
      3.98
     ]
-   },
-   "nip": {
-    "v": 2,
-    "p": [
-     "Handicap Aston Villa +0,5",
-     0.709
-    ],
-    "k": 0.95,
-    "a": [
-     "Tirs totaux : moins de 27,5",
-     0.546
-    ],
-    "s": 1
    }
   },
   {
@@ -6348,8 +6338,11 @@
    "hc": "https://crests.football-data.org/62.png",
    "ac": "https://crests.football-data.org/71.png",
    "i": 560705,
-   "st": "pre",
-   "sc": null,
+   "st": "fin",
+   "sc": [
+    0,
+    2
+   ],
    "e": {
     "s": [
      14.79,
@@ -6371,19 +6364,6 @@
      5.74,
      3.53
     ]
-   },
-   "nip": {
-    "v": 2,
-    "p": [
-     "Double chance : Everton ou Sunderland",
-     0.709
-    ],
-    "k": 0.95,
-    "a": [
-     "Tirs cadrés : plus de 7,5",
-     0.546
-    ],
-    "s": 1
    }
   },
   {
@@ -7302,8 +7282,11 @@
    "hc": "https://crests.football-data.org/63.png",
    "ac": "https://crests.football-data.org/397.png",
    "i": 560708,
-   "st": "pre",
-   "sc": null,
+   "st": "fin",
+   "sc": [
+    0,
+    4
+   ],
    "e": {
     "s": [
      12.19,
@@ -7325,19 +7308,6 @@
      5.38,
      4.44
     ]
-   },
-   "nip": {
-    "v": 2,
-    "p": [
-     "Double chance : nul ou Brighton Hove",
-     0.709
-    ],
-    "k": 1.0,
-    "a": [
-     "Tirs totaux : moins de 27,5",
-     0.546
-    ],
-    "s": 1
    }
   },
   {
@@ -8256,8 +8226,11 @@
    "hc": "https://crests.football-data.org/73.png",
    "ac": "https://crests.football-data.org/bournemouth.png",
    "i": 560709,
-   "st": "pre",
-   "sc": null,
+   "st": "fin",
+   "sc": [
+    1,
+    0
+   ],
    "e": {
     "s": [
      13.84,
@@ -8279,19 +8252,6 @@
      6.61,
      4.22
     ]
-   },
-   "nip": {
-    "v": 2,
-    "p": [
-     "Plus de 1,5 buts",
-     0.709
-    ],
-    "k": 1.0,
-    "a": [
-     "Fautes : plus de 25,5",
-     0.546
-    ],
-    "s": 1
    }
   },
   {
@@ -9202,8 +9162,11 @@
    "hc": "https://crests.football-data.org/349.png",
    "ac": "https://crests.football-data.org/402.png",
    "i": 560711,
-   "st": "pre",
-   "sc": null,
+   "st": "fin",
+   "sc": [
+    0,
+    0
+   ],
    "e": {
     "s": [
      14.08,
@@ -9225,19 +9188,6 @@
      4.31,
      4.26
     ]
-   },
-   "nip": {
-    "v": 2,
-    "p": [
-     "Tirs totaux : plus de 24,5",
-     0.709
-    ],
-    "k": 0.95,
-    "a": [
-     "Tirs totaux : moins de 28,5",
-     0.525
-    ],
-    "s": 1
    }
   },
   {
@@ -20301,7 +20251,8 @@
     "a": [
      "Tirs cadrés : plus de 9,5",
      0.546
-    ]
+    ],
+    "s": 1
    }
   },
   {
@@ -21270,7 +21221,8 @@
     "a": [
      "Les deux marquent : oui",
      0.546
-    ]
+    ],
+    "s": 1
    }
   },
   {
@@ -22223,7 +22175,8 @@
     "a": [
      "Tirs cadrés : plus de 9,5",
      0.546
-    ]
+    ],
+    "s": 1
    }
   },
   {
@@ -23176,7 +23129,8 @@
     "a": [
      "Plus de 2,5 buts",
      0.546
-    ]
+    ],
+    "s": 1
    }
   },
   {
@@ -64257,8 +64211,11 @@
    "hc": "https://crests.football-data.org/322.png",
    "ac": "https://crests.football-data.org/64.png",
    "i": 560710,
-   "st": "pre",
-   "sc": null,
+   "st": "fin",
+   "sc": [
+    1,
+    1
+   ],
    "e": {
     "s": [
      11.73,
@@ -64279,18 +64236,6 @@
     "r": [
      4.34,
      7.46
-    ]
-   },
-   "nip": {
-    "v": 2,
-    "p": [
-     "Double chance : Hull City ou Liverpool",
-     0.709
-    ],
-    "k": 0.71,
-    "a": [
-     "Tirs totaux : plus de 28,5",
-     0.541
     ]
    }
   },
@@ -67902,8 +67847,11 @@
    "hc": "https://crests.football-data.org/67.png",
    "ac": "https://crests.football-data.org/65.png",
    "i": 560707,
-   "st": "pre",
-   "sc": null,
+   "st": "fin",
+   "sc": [
+    1,
+    2
+   ],
    "e": {
     "s": [
      10.97,
@@ -67924,18 +67872,6 @@
     "r": [
      5.34,
      5.05
-    ]
-   },
-   "nip": {
-    "v": 2,
-    "p": [
-     "Corn. : plus de 8,5",
-     0.709
-    ],
-    "k": 1.0,
-    "a": [
-     "Tirs totaux : plus de 25,5",
-     0.546
     ]
    }
   },
@@ -143581,7 +143517,7 @@
   "st. patricks": "https://r2.thesportsdb.com/images/media/team/badge/bbh2qc1788970563.png",
   "dundalk": "https://r2.thesportsdb.com/images/media/team/badge/uzyrla1770290793.png",
   "sao paulo": "https://r2.thesportsdb.com/images/media/team/badge/sxpupx1473538135.png",
-  "__intl": "sélections : 2 matchs ajoutés (uefa.nations: 0 matchs ; fifa.friendly: 2 matchs ; caf.nations: 0 matchs ; caf.nations_qual: 0 matchs ; fifa.world: 0 matchs ; fifa.worldq.caf: 0 matchs ; fifa.worldq.uefa: 0 matchs ; fifa.worldq.conmebol: 0 matchs ; fifa.worldq.afc: 0 matchs ; fifa.worldq.concacaf: 0 matchs ; uefa.euro: 0 matchs ; uefa.euroq: 0 matchs ; conmebol.america: 0 matchs ; concacaf.gold: 0 matchs ; concacaf.nations.league: 0 matchs ; afc.asian.cup: 0 matchs ; fifa.arab.cup: 0 matchs (erreur : HTTP Error 400: Bad Request) ; uefa.nations stats : aucun match terminé trouvé ; caf.nations stats : aucun match terminé trouvé) ; NIPER PRO v2 (2026-12-20) : 144 matchs",
+  "__intl": "sélections : 2 matchs ajoutés (uefa.nations: 0 matchs ; fifa.friendly: 2 matchs ; caf.nations: 0 matchs ; caf.nations_qual: 0 matchs ; fifa.world: 0 matchs ; fifa.worldq.caf: 0 matchs ; fifa.worldq.uefa: 0 matchs ; fifa.worldq.conmebol: 0 matchs ; fifa.worldq.afc: 0 matchs ; fifa.worldq.concacaf: 0 matchs ; uefa.euro: 0 matchs ; uefa.euroq: 0 matchs ; conmebol.america: 0 matchs ; concacaf.gold: 0 matchs ; concacaf.nations.league: 0 matchs ; afc.asian.cup: 0 matchs ; fifa.arab.cup: 0 matchs (erreur : HTTP Error 400: Bad Request) ; uefa.nations stats : aucun match terminé trouvé ; caf.nations stats : aucun match terminé trouvé) ; NIPER PRO v2 (2026-12-20) : 137 matchs",
   "japon": "https://flagcdn.com/w80/jp.png",
   "brésil": "https://flagcdn.com/w80/br.png",
   "kosovo": "https://flagcdn.com/w80/xk.png",
