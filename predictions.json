@@ -1,5 +1,5 @@
 {
- "updated": "01/01/2027 04:36 UTC",
+ "updated": "01/01/2027 14:09 UTC",
  "matches": [
   {
    "l": "Premier League",
@@ -14084,8 +14084,11 @@
    "hc": "https://crests.football-data.org/384.png",
    "ac": "https://crests.football-data.org/76.png",
    "i": 562059,
-   "st": "pre",
-   "sc": null,
+   "st": "live",
+   "sc": [
+    2,
+    0
+   ],
    "e": {
     "s": [
      10.73,
@@ -14107,19 +14110,6 @@
      4.96,
      6.94
     ]
-   },
-   "nip": {
-    "v": 2,
-    "p": [
-     "Double chance : Millwall ou Wolverhampton",
-     0.709
-    ],
-    "k": 0.84,
-    "a": [
-     "Les deux marquent : oui",
-     0.541
-    ],
-    "s": 1
    }
   },
   {
@@ -15069,13 +15059,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Handicap Preston NE +1,5",
-     0.709
+     "Double chance : Middlesbrough ou Preston NE",
+     0.702
     ],
     "k": 1.0,
     "a": [
      "Victoire Middlesbrough (V1)",
-     0.525
+     0.536
     ],
     "s": 1
    }
@@ -16011,15 +16001,14 @@
    "nip": {
     "v": 2,
     "p": [
-     "Double chance : Southampton ou nul",
-     0.709
+     "Les deux marquent : oui",
+     0.678
     ],
     "k": 0.9,
     "a": [
-     "Victoire Southampton (V1)",
-     0.546
-    ],
-    "s": 1
+     "Cardiff : moins de 1,5 buts",
+     0.537
+    ]
    }
   },
   {
@@ -16970,12 +16959,12 @@
     "v": 2,
     "p": [
      "Double chance : Watford ou QPR",
-     0.709
+     0.702
     ],
     "k": 1.0,
     "a": [
      "Handicap Watford +0,5",
-     0.546
+     0.537
     ],
     "s": 1
    }
@@ -17927,13 +17916,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Fautes : moins de 24,5",
-     0.709
+     "Tirs totaux : moins de 30,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Tirs totaux : moins de 28,5",
-     0.546
+     "Derby County : moins de 1,5 buts",
+     0.537
     ],
     "s": 1
    }
@@ -18878,13 +18867,14 @@
     "v": 2,
     "p": [
      "Portsmouth : moins de 1,5 buts",
-     0.709
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Handicap Birmingham -0,5",
-     0.546
-    ]
+     "Victoire Birmingham (V1)",
+     0.537
+    ],
+    "s": 1
    }
   },
   {
@@ -19835,13 +19825,14 @@
     "v": 2,
     "p": [
      "Double chance : West Brom ou nul",
-     0.709
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Les deux marquent : non",
-     0.546
-    ]
+     "Tirs totaux : moins de 26,5",
+     0.537
+    ],
+    "s": 1
    }
   },
   {
@@ -20721,13 +20712,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Handicap Lincoln City +1,5",
-     0.709
+     "Norwich : moins de 2,5 buts",
+     0.702
     ],
     "k": 0.84,
     "a": [
-     "Plus de 2,5 buts",
-     0.546
+     "Corn. : plus de 9,5",
+     0.537
     ]
    }
   },
@@ -21670,13 +21661,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Double chance : Swansea ou Charlton",
-     0.709
+     "Fautes : moins de 24,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Fautes : moins de 22,5",
-     0.546
+     "Fautes : plus de 20,5",
+     0.536
     ]
    }
   },
@@ -22557,13 +22548,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Double chance : Wrexham ou nul",
-     0.668
+     "Tirs totaux : plus de 20,5",
+     0.702
     ],
     "k": 0.83,
     "a": [
-     "Tirs totaux : plus de 22,5",
-     0.546
+     "Plus de 2,5 buts",
+     0.536
     ]
    }
   },
@@ -23444,13 +23435,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "West Ham : moins de 2,5 buts",
-     0.709
+     "Tirs totaux : plus de 23,5",
+     0.702
     ],
     "k": 0.84,
     "a": [
-     "Fautes : moins de 20,5",
-     0.57
+     "West Ham : plus de 1,5 buts",
+     0.537
     ]
    }
   },
@@ -24389,13 +24380,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "AFC Wimbledon : moins de 1,5 buts",
-     0.709
+     "Handicap Peterboro +0,5",
+     0.702
     ],
     "k": 0.95,
     "a": [
-     "Double chance : AFC Wimbledon ou nul",
-     0.57
+     "Tirs totaux : plus de 25,5",
+     0.537
     ]
    }
   },
@@ -25236,12 +25227,12 @@
     "v": 2,
     "p": [
      "Double chance : Barnsley ou Notts County",
-     0.709
+     0.702
     ],
     "k": 0.75,
     "a": [
      "Fautes : plus de 24,5",
-     0.546
+     0.537
     ]
    }
   },
@@ -26180,13 +26171,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Double chance : Blackpool ou Doncaster",
-     0.709
+     "Plus de 1,5 buts",
+     0.678
     ],
     "k": 0.95,
     "a": [
      "Fautes : moins de 24,5",
-     0.546
+     0.537
     ]
    }
   },
@@ -27035,13 +27026,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs cadrés : moins de 9,5",
-     0.709
+     "Fautes : moins de 28,5",
+     0.702
     ],
     "k": 0.76,
     "a": [
      "Les deux marquent : non",
-     0.525
+     0.536
     ]
    }
   },
@@ -27899,13 +27890,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs totaux : plus de 25,5",
-     0.709
+     "Double chance : nul ou Oxford",
+     0.678
     ],
     "k": 0.77,
     "a": [
      "Tirs totaux : plus de 27,5",
-     0.546
+     0.537
     ]
    }
   },
@@ -28768,13 +28759,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs totaux : plus de 23,5",
-     0.709
+     "Tirs cadrés : plus de 7,5",
+     0.702
     ],
     "k": 0.82,
     "a": [
-     "Milton Keynes Dons : moins de 1,5 buts",
-     0.546
+     "Fautes : moins de 21,5",
+     0.537
     ]
    }
   },
@@ -29637,13 +29628,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs cadrés : moins de 10,5",
-     0.709
+     "Double chance : Sheffield Weds ou Huddersfield",
+     0.702
     ],
     "k": 0.82,
     "a": [
      "Les deux marquent : oui",
-     0.565
+     0.537
     ]
    }
   },
@@ -30582,13 +30573,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Handicap Bradford +0,5",
-     0.709
+     "Double chance : nul ou Bradford",
+     0.702
     ],
     "k": 0.95,
     "a": [
      "Moins de 2,5 buts",
-     0.57
+     0.537
     ]
    }
   },
@@ -31437,13 +31428,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Double chance : Wycombe ou Leicester",
-     0.709
+     "Moins de 3,5 buts",
+     0.678
     ],
     "k": 0.76,
     "a": [
-     "Wycombe : moins de 1,5 buts",
-     0.546
+     "Tirs totaux : plus de 25,5",
+     0.537
     ]
    }
   },
@@ -32382,13 +32373,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Handicap Shrewsbury +1,5",
-     0.709
+     "Tirs totaux : plus de 22,5",
+     0.678
     ],
     "k": 0.95,
     "a": [
-     "Victoire Accrington (V1)",
-     0.525
+     "Accrington : plus de 1,5 buts",
+     0.536
     ]
    }
   },
@@ -33238,12 +33229,12 @@
     "v": 2,
     "p": [
      "Tirs totaux : plus de 22,5",
-     0.709
+     0.702
     ],
     "k": 0.76,
     "a": [
-     "Fautes : plus de 23,5",
-     0.57
+     "Plus de 2,5 buts",
+     0.537
     ]
    }
   },
@@ -34182,13 +34173,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs totaux : moins de 28,5",
-     0.709
+     "Handicap Crewe +0,5",
+     0.702
     ],
     "k": 0.95,
     "a": [
      "Les deux marquent : oui",
-     0.546
+     0.537
     ]
    }
   },
@@ -35135,13 +35126,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Double chance : Grimsby ou Tranmere",
-     0.709
+     "Moins de 3,5 buts",
+     0.702
     ],
     "k": 1.0,
     "a": [
      "Plus de 2,5 buts",
-     0.546
+     0.536
     ]
    }
   },
@@ -36080,13 +36071,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Double chance : Newport County ou Barnet",
-     0.709
+     "Double chance : nul ou Barnet",
+     0.702
     ],
     "k": 0.95,
     "a": [
      "Les deux marquent : oui",
-     0.546
+     0.537
     ]
    }
   },
@@ -37025,13 +37016,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs totaux : moins de 25,5",
-     0.709
+     "Handicap Port Vale +0,5",
+     0.702
     ],
     "k": 0.95,
     "a": [
      "Fautes : moins de 23,5",
-     0.57
+     0.537
     ]
    }
   },
@@ -37890,12 +37881,12 @@
     "v": 2,
     "p": [
      "Handicap Chesterfield +0,5",
-     0.709
+     0.702
     ],
     "k": 0.77,
     "a": [
-     "Fautes : moins de 20,5",
-     0.565
+     "Chesterfield : plus de 1,5 buts",
+     0.536
     ]
    }
   },
@@ -38834,13 +38825,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Handicap Swindon +0,5",
-     0.709
+     "Double chance : Swindon ou nul",
+     0.702
     ],
     "k": 0.95,
     "a": [
      "Les deux marquent : non",
-     0.546
+     0.536
     ]
    }
   },
@@ -39787,13 +39778,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Double chance : Walsall ou nul",
-     0.709
+     "Tirs totaux : plus de 24,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
      "Walsall : plus de 1,5 buts",
-     0.546
+     0.537
     ]
    }
   },
@@ -40652,12 +40643,12 @@
     "v": 2,
     "p": [
      "Double chance : York ou Salford",
-     0.709
+     0.702
     ],
     "k": 0.77,
     "a": [
      "Corn. : plus de 10,5",
-     0.57
+     0.537
     ]
    }
   },
@@ -41600,13 +41591,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs cadrés : moins de 10,5",
-     0.709
+     "Handicap Sheffield Utd +0,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
      "Tirs cadrés : moins de 9,5",
-     0.546
+     0.537
     ]
    }
   },
@@ -42545,13 +42536,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Double chance : Leeds United ou Everton",
-     0.709
+     "Plus de 1,5 buts",
+     0.702
     ],
     "k": 0.95,
     "a": [
-     "Les deux marquent : non",
-     0.546
+     "Leeds United : moins de 1,5 buts",
+     0.537
     ]
    }
   },
@@ -43498,13 +43489,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs totaux : plus de 22,5",
-     0.709
+     "Tirs totaux : moins de 29,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Tirs cadrés : moins de 8,5",
-     0.546
+     "Genoa : moins de 1,5 buts",
+     0.537
     ],
     "s": 1
    }
@@ -44452,13 +44443,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Double chance : Brighton Hove ou nul",
-     0.709
+     "Tirs totaux : plus de 25,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Handicap Brighton Hove -0,5",
-     0.565
+     "Tirs totaux : plus de 27,5",
+     0.537
     ],
     "s": 1
    }
@@ -45423,12 +45414,12 @@
     "v": 2,
     "p": [
      "Fautes : moins de 23,5",
-     0.668
+     0.678
     ],
     "k": 1.0,
     "a": [
-     "Tirs cadrés : plus de 8,5",
-     0.565
+     "Handicap Dundee +0,5",
+     0.537
     ]
    }
   },
@@ -46375,13 +46366,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Handicap Atleti +0,5",
-     0.709
+     "Double chance : nul ou Atleti",
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Corn. : moins de 12,5",
-     0.565
+     "Tirs totaux : moins de 30,5",
+     0.537
     ],
     "s": 1
    }
@@ -47321,14 +47312,15 @@
    "nip": {
     "v": 2,
     "p": [
-     "Handicap Sociedad B +1,5",
-     0.668
+     "Tirs totaux : plus de 24,5",
+     0.702
     ],
     "k": 0.95,
     "a": [
-     "Handicap Eibar -0,5",
-     0.565
-    ]
+     "Fautes : moins de 25,5",
+     0.537
+    ],
+    "s": 1
    }
   },
   {
@@ -48239,13 +48231,14 @@
     "v": 2,
     "p": [
      "Tirs totaux : moins de 20,5",
-     0.668
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Fautes : plus de 24,5",
-     0.546
-    ]
+     "Double chance : nul ou Aldershot",
+     0.537
+    ],
+    "s": 1
    }
   },
   {
@@ -49183,13 +49176,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Double chance : Torino ou nul",
-     0.709
+     "Plus de 1,5 buts",
+     0.702
     ],
     "k": 0.95,
     "a": [
      "Tirs cadrés : moins de 9,5",
-     0.57
+     0.537
     ],
     "s": 1
    }
@@ -50137,13 +50130,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs totaux : moins de 30,5",
-     0.709
+     "Double chance : nul ou Lazio",
+     0.702
     ],
     "k": 1.0,
     "a": [
      "Lazio : plus de 1,5 buts",
-     0.546
+     0.537
     ],
     "s": 1
    }
@@ -51091,15 +51084,14 @@
    "nip": {
     "v": 2,
     "p": [
-     "Double chance : Brentford ou Crystal Palace",
-     0.709
+     "Brentford : plus de 1,5 buts",
+     0.664
     ],
     "k": 1.0,
     "a": [
-     "Fautes : moins de 21,5",
-     0.546
-    ],
-    "s": 1
+     "Victoire Brentford (V1)",
+     0.537
+    ]
    }
   },
   {
@@ -52037,13 +52029,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Arsenal : plus de 1,5 buts",
-     0.709
+     "Tirs cadrés : moins de 10,5",
+     0.702
     ],
     "k": 0.95,
     "a": [
-     "Corn. : moins de 9,5",
-     0.571
+     "Les deux marquent : non",
+     0.537
     ],
     "s": 1
    }
@@ -52848,15 +52840,14 @@
    "nip": {
     "v": 2,
     "p": [
-     "Corn. : plus de 7,5",
-     0.709
+     "Double chance : nul ou Hull City",
+     0.678
     ],
     "k": 0.69,
     "a": [
      "Moins de 2,5 buts",
-     0.546
-    ],
-    "s": 1
+     0.537
+    ]
    }
   },
   {
@@ -53660,12 +53651,12 @@
     "v": 2,
     "p": [
      "Victoire Liverpool (V1)",
-     0.709
+     0.702
     ],
     "k": 0.73,
     "a": [
-     "Corn. : moins de 11,5",
-     0.565
+     "Fautes : moins de 22,5",
+     0.537
     ],
     "s": 1
    }
@@ -54613,15 +54604,14 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs cadrés : plus de 6,5",
-     0.709
+     "Handicap Nottingham +0,5",
+     0.678
     ],
     "k": 1.0,
     "a": [
      "Tirs totaux : moins de 27,5",
-     0.546
-    ],
-    "s": 1
+     0.536
+    ]
    }
   },
   {
@@ -55571,13 +55561,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Moins de 3,5 buts",
-     0.709
+     "Tirs totaux : plus de 23,5",
+     0.678
     ],
     "k": 1.0,
     "a": [
-     "Falkirk : moins de 1,5 buts",
-     0.546
+     "Hibernian : moins de 1,5 buts",
+     0.537
     ]
    }
   },
@@ -56540,14 +56530,15 @@
    "nip": {
     "v": 2,
     "p": [
-     "Corn. : moins de 11,5",
-     0.709
+     "Fautes : moins de 28,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Tirs totaux : plus de 27,5",
-     0.546
-    ]
+     "Fautes : plus de 24,5",
+     0.537
+    ],
+    "s": 1
    }
   },
   {
@@ -57497,13 +57488,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Double chance : Motherwell ou nul",
-     0.709
+     "Double chance : Motherwell ou St Johnstone",
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "St Johnstone : moins de 1,5 buts",
-     0.546
+     "Tirs cadrés : moins de 9,5",
+     0.536
     ]
    }
   },
@@ -58442,13 +58433,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Double chance : Cambridge ou Mansfield",
-     0.709
+     "Double chance : Cambridge ou nul",
+     0.702
     ],
     "k": 0.95,
     "a": [
      "Les deux marquent : oui",
-     0.546
+     0.536
     ]
    }
   },
@@ -59387,13 +59378,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Handicap Luton +0,5",
-     0.668
+     "Double chance : nul ou Luton",
+     0.678
     ],
     "k": 0.95,
     "a": [
-     "Fautes : plus de 24,5",
-     0.57
+     "Corn. : moins de 11,5",
+     0.537
     ]
    }
   },
@@ -60340,13 +60331,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs totaux : plus de 20,5",
-     0.709
+     "Stockport : moins de 2,5 buts",
+     0.678
     ],
     "k": 1.0,
     "a": [
      "Les deux marquent : oui",
-     0.546
+     0.536
     ]
    }
   },
@@ -61204,13 +61195,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Plus de 1,5 buts",
-     0.668
+     "Fautes : plus de 21,5",
+     0.702
     ],
     "k": 0.77,
     "a": [
-     "Moins de 2,5 buts",
-     0.546
+     "Tirs totaux : plus de 22,5",
+     0.537
     ]
    }
   },
@@ -62069,12 +62060,12 @@
     "v": 2,
     "p": [
      "Northampton : moins de 1,5 buts",
-     0.709
+     0.702
     ],
     "k": 0.76,
     "a": [
-     "Fautes : plus de 22,5",
-     0.546
+     "Tirs totaux : plus de 20,5",
+     0.537
     ]
    }
   },
@@ -62915,12 +62906,12 @@
     "v": 2,
     "p": [
      "Double chance : Inverness C ou Dunfermline",
-     0.709
+     0.702
     ],
     "k": 0.85,
     "a": [
-     "Moins de 2,5 buts",
-     0.546
+     "Double chance : Inverness C ou nul",
+     0.537
     ]
    }
   },
@@ -63875,13 +63866,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Handicap Morton +1,5",
-     0.709
+     "Moins de 3,5 buts",
+     0.678
     ],
     "k": 1.0,
     "a": [
      "Les deux marquent : oui",
-     0.541
+     0.536
     ]
    }
   },
@@ -64852,13 +64843,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Double chance : Queens Park ou Ayr",
-     0.709
+     "Fautes : moins de 24,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Moins de 2,5 buts",
-     0.546
+     "Ayr : moins de 1,5 buts",
+     0.537
     ]
    }
   },
@@ -65813,13 +65804,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Handicap Arbroath +1,5",
-     0.709
+     "Handicap Raith Rvs +0,5",
+     0.678
     ],
     "k": 1.0,
     "a": [
-     "Les deux marquent : non",
-     0.546
+     "Fautes : moins de 24,5",
+     0.537
     ]
    }
   },
@@ -66668,13 +66659,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Handicap Stenhousemuir +1,5",
-     0.709
+     "Moins de 3,5 buts",
+     0.702
     ],
     "k": 0.85,
     "a": [
-     "Les deux marquent : oui",
-     0.546
+     "Tirs cadrés : moins de 8,5",
+     0.537
     ]
    }
   },
@@ -67433,13 +67424,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Double chance : nul ou East Kilbride",
-     0.709
+     "Corn. : plus de 7,5",
+     0.702
     ],
     "k": 0.76,
     "a": [
-     "Corn. : moins de 9,5",
-     0.571
+     "Handicap Airdrie Utd +0,5",
+     0.537
     ]
    }
   },
@@ -68394,13 +68385,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Handicap East Fife +1,5",
-     0.709
+     "Double chance : East Fife ou Hamilton",
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Corn. : moins de 9,5",
-     0.546
+     "Hamilton : moins de 1,5 buts",
+     0.537
     ]
    }
   },
@@ -69371,13 +69362,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Double chance : Montrose ou Cove Rangers",
-     0.709
+     "Fautes : moins de 25,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
      "Plus de 2,5 buts",
-     0.546
+     0.537
     ]
    }
   },
@@ -70227,12 +70218,12 @@
     "v": 2,
     "p": [
      "Ross County : plus de 1,5 buts",
-     0.709
+     0.702
     ],
     "k": 0.81,
     "a": [
      "Tirs cadrés : moins de 7,5",
-     0.57
+     0.537
     ]
    }
   },
@@ -71204,12 +71195,12 @@
     "v": 2,
     "p": [
      "Tirs totaux : moins de 21,5",
-     0.709
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Corn. : moins de 10,5",
-     0.57
+     "Alloa : moins de 1,5 buts",
+     0.537
     ]
    }
   },
@@ -72164,13 +72155,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Handicap Annan Athletic +1,5",
-     0.709
+     "Tirs cadrés : moins de 10,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Moins de 3,5 buts",
-     0.546
+     "Annan Athletic : moins de 1,5 buts",
+     0.537
     ]
    }
   },
@@ -73141,13 +73132,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Double chance : Clyde ou Stranraer",
-     0.709
+     "Handicap Clyde +0,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
      "Les deux marquent : oui",
-     0.546
+     0.537
     ]
    }
   },
@@ -74119,12 +74110,12 @@
     "v": 2,
     "p": [
      "Moins de 3,5 buts",
-     0.668
+     0.678
     ],
     "k": 1.0,
     "a": [
-     "Fautes : plus de 25,5",
-     0.546
+     "Edinburgh City : moins de 1,5 buts",
+     0.537
     ]
    }
   },
@@ -74955,13 +74946,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Fautes : plus de 21,5",
-     0.709
+     "Moins de 3,5 buts",
+     0.678
     ],
     "k": 0.84,
     "a": [
      "Tirs cadrés : moins de 9,5",
-     0.546
+     0.536
     ]
    }
   },
@@ -75916,13 +75907,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs cadrés : plus de 7,5",
-     0.709
+     "Double chance : Stirling ou Dumbarton",
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Stirling : moins de 1,5 buts",
-     0.525
+     "Tirs cadrés : moins de 10,5",
+     0.537
     ]
    }
   },
@@ -76829,13 +76820,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Plus de 1,5 buts",
-     0.709
+     "Tirs cadrés : plus de 7,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
      "Altrincham : moins de 1,5 buts",
-     0.565
+     0.537
     ]
    }
   },
@@ -77746,13 +77737,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Corn. : plus de 8,5",
-     0.709
+     "Fautes : moins de 27,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
      "Plus de 2,5 buts",
-     0.546
+     0.537
     ]
    }
   },
@@ -78651,13 +78642,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Plus de 2,5 buts",
-     0.709
+     "Victoire Carlisle (V1)",
+     0.678
     ],
     "k": 1.0,
     "a": [
      "Tirs totaux : moins de 20,5",
-     0.541
+     0.536
     ]
    }
   },
@@ -79483,13 +79474,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs cadrés : moins de 11,5",
-     0.709
+     "Fautes : moins de 28,5",
+     0.702
     ],
     "k": 0.77,
     "a": [
      "Les deux marquent : oui",
-     0.546
+     0.537
     ]
    }
   },
@@ -80372,13 +80363,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Handicap Boreham Wood +0,5",
-     0.709
+     "Double chance : nul ou Boreham Wood",
+     0.702
     ],
     "k": 0.9,
     "a": [
-     "Handicap Boreham Wood -0,5",
-     0.525
+     "Tirs cadrés : moins de 9,5",
+     0.571
     ]
    }
   },
@@ -81285,13 +81276,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Handicap Halifax +1,5",
-     0.709
+     "Handicap Southend +0,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Halifax : moins de 1,5 buts",
-     0.546
+     "Handicap Halifax +0,5",
+     0.536
     ]
    }
   },
@@ -82161,13 +82152,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Handicap Hartlepool +0,5",
-     0.709
+     "Double chance : nul ou Hartlepool",
+     0.702
     ],
     "k": 0.85,
     "a": [
      "Corn. : moins de 10,5",
-     0.546
+     0.537
     ]
    }
   },
@@ -83024,13 +83015,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Moins de 3,5 buts",
-     0.709
+     "Harrogate : moins de 2,5 buts",
+     0.678
     ],
     "k": 0.84,
     "a": [
      "Victoire Harrogate (V2)",
-     0.565
+     0.536
     ]
    }
   },
@@ -83929,13 +83920,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Corn. : plus de 7,5",
-     0.709
+     "Double chance : Tamworth ou nul",
+     0.678
     ],
     "k": 1.0,
     "a": [
-     "Handicap Tamworth -0,5",
-     0.546
+     "Tamworth : plus de 1,5 buts",
+     0.537
     ]
    }
   },
@@ -84826,13 +84817,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Double chance : Woking ou nul",
-     0.709
+     "Fautes : plus de 22,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Handicap Woking -0,5",
-     0.546
+     "Woking : plus de 1,5 buts",
+     0.537
     ]
    }
   },
@@ -85668,13 +85659,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs cadrés : moins de 10,5",
-     0.709
+     "Handicap Worthing +0,5",
+     0.702
     ],
     "k": 0.76,
     "a": [
-     "Corn. : plus de 9,5",
-     0.525
+     "Double chance : nul ou Kidderminster",
+     0.537
     ]
    }
   },
@@ -86997,13 +86988,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs totaux : moins de 30,5",
-     0.709
+     "Fautes : plus de 23,5",
+     0.702
     ],
     "k": 0.95,
     "a": [
-     "Tirs cadrés : moins de 8,5",
-     0.571
+     "Les deux marquent : oui",
+     0.536
     ]
    }
   },
@@ -87735,13 +87726,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Fautes : plus de 24,5",
-     0.709
+     "Double chance : Girona ou Sabadell",
+     0.702
     ],
     "k": 0.65,
     "a": [
-     "Victoire Girona (V1)",
-     0.525
+     "Tirs totaux : plus de 23,5",
+     0.537
     ]
    }
   },
@@ -88688,13 +88679,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs totaux : plus de 25,5",
-     0.709
+     "Handicap Brest +1,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Tirs totaux : plus de 27,5",
-     0.546
+     "Fautes : plus de 23,5",
+     0.571
     ]
    }
   },
@@ -89471,13 +89462,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Fautes : plus de 21,5",
-     0.709
+     "Fautes : moins de 27,5",
+     0.678
     ],
     "k": 0.71,
     "a": [
-     "Roma : plus de 2,5 buts",
-     0.565
+     "Moins de 4,5 buts",
+     0.537
     ]
    }
   },
@@ -90424,13 +90415,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Double chance : nul ou Aston Villa",
-     0.709
+     "Tirs totaux : plus de 25,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
      "Les deux marquent : oui",
-     0.546
+     0.536
     ]
    }
   },
@@ -91377,13 +91368,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs cadrés : moins de 11,5",
-     0.709
+     "Handicap Osasuna +1,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Victoire Real Sociedad (V1)",
-     0.525
+     "Tirs totaux : plus de 27,5",
+     0.537
     ]
    }
   },
@@ -92322,13 +92313,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs cadrés : moins de 10,5",
-     0.709
+     "Plus de 1,5 buts",
+     0.702
     ],
     "k": 0.95,
     "a": [
      "Tirs totaux : moins de 26,5",
-     0.546
+     0.537
     ]
    }
   },
@@ -93276,12 +93267,12 @@
     "v": 2,
     "p": [
      "Corn. : moins de 10,5",
-     0.709
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Fautes : plus de 30,5",
-     0.546
+     "Double chance : Clermont ou nul",
+     0.537
     ]
    }
   },
@@ -93888,12 +93879,12 @@
     "v": 2,
     "p": [
      "Double chance : Dijon ou nul",
-     0.709
+     0.702
     ],
     "k": 0.6,
     "a": [
      "Les deux marquent : oui",
-     0.565
+     0.537
     ]
    }
   },
@@ -94833,12 +94824,12 @@
     "v": 2,
     "p": [
      "Tirs cadrés : plus de 6,5",
-     0.709
+     0.702
     ],
     "k": 0.95,
     "a": [
-     "Plus de 2,5 buts",
-     0.546
+     "Les deux marquent : oui",
+     0.537
     ]
    }
   },
@@ -95615,13 +95606,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Fautes : plus de 24,5",
-     0.709
+     "Double chance : Grenoble ou nul",
+     0.678
     ],
     "k": 0.7,
     "a": [
      "Les deux marquent : non",
-     0.546
+     0.536
     ]
    }
   },
@@ -96560,13 +96551,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Handicap Guingamp +1,5",
-     0.709
+     "Tirs totaux : moins de 30,5",
+     0.702
     ],
     "k": 0.95,
     "a": [
      "Les deux marquent : non",
-     0.546
+     0.536
     ]
    }
   },
@@ -97513,13 +97504,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs totaux : plus de 22,5",
-     0.709
+     "Fautes : plus de 26,5",
+     0.678
     ],
     "k": 1.0,
     "a": [
-     "Tirs cadrés : plus de 8,5",
-     0.546
+     "Tirs totaux : moins de 28,5",
+     0.537
     ]
    }
   },
@@ -98459,12 +98450,12 @@
     "v": 2,
     "p": [
      "Tirs totaux : plus de 22,5",
-     0.709
+     0.702
     ],
     "k": 0.95,
     "a": [
-     "Tirs totaux : moins de 25,5",
-     0.525
+     "Fautes : moins de 21,5",
+     0.536
     ]
    }
   },
@@ -99224,12 +99215,12 @@
     "v": 2,
     "p": [
      "Handicap Stade Rennais +0,5",
-     0.709
+     0.702
     ],
     "k": 0.68,
     "a": [
      "Tirs totaux : plus de 25,5",
-     0.546
+     0.537
     ]
    }
   },
@@ -100176,13 +100167,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Toulouse : moins de 2,5 buts",
-     0.709
+     "Handicap Angers SCO +1,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
      "Tirs totaux : moins de 26,5",
-     0.546
+     0.536
     ]
    }
   },
@@ -101129,13 +101120,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Double chance : Monaco ou Nice",
-     0.709
+     "Double chance : Monaco ou nul",
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Monaco : plus de 1,5 buts",
-     0.546
+     "Tirs totaux : moins de 26,5",
+     0.537
     ]
    }
   },
@@ -102075,12 +102066,12 @@
     "v": 2,
     "p": [
      "Double chance : Lorient ou Auxerre",
-     0.709
+     0.702
     ],
     "k": 0.95,
     "a": [
-     "Fautes : moins de 26,5",
-     0.546
+     "Tirs totaux : moins de 25,5",
+     0.537
     ]
    }
   },
@@ -103010,13 +103001,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Les deux marquent : oui",
-     0.709
+     "Barça : moins de 2,5 buts",
+     0.702
     ],
     "k": 0.85,
     "a": [
-     "Moins de 4,5 buts",
-     0.546
+     "Barça : plus de 1,5 buts",
+     0.537
     ]
    }
   },
@@ -103963,13 +103954,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs totaux : plus de 22,5",
-     0.709
+     "Tirs totaux : moins de 29,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
      "Tirs totaux : plus de 24,5",
-     0.546
+     0.537
     ]
    }
   },
@@ -104916,13 +104907,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs totaux : plus de 22,5",
-     0.709
+     "Handicap Santa Clara +1,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Plus de 2,5 buts",
-     0.546
+     "Sporting CP : plus de 1,5 buts",
+     0.537
     ]
    }
   },
@@ -105861,13 +105852,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Corn. : moins de 11,5",
-     0.709
+     "Tirs totaux : plus de 27,5",
+     0.702
     ],
     "k": 0.95,
     "a": [
-     "Fautes : moins de 21,5",
-     0.546
+     "Tirs totaux : plus de 30,5",
+     0.536
     ],
     "s": 1
    }
@@ -106836,12 +106827,12 @@
     "v": 2,
     "p": [
      "Handicap Rangers +0,5",
-     0.709
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Celtic : moins de 1,5 buts",
-     0.546
+     "Moins de 3,5 buts",
+     0.537
     ],
     "s": 1
    }
@@ -107789,13 +107780,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Handicap Sevilla FC +1,5",
-     0.709
+     "Tirs cadrés : plus de 7,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
      "Handicap Villarreal -0,5",
-     0.57
+     0.537
     ],
     "s": 1
    }
@@ -108735,13 +108726,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Handicap Cordoba +0,5",
-     0.709
+     "Double chance : Cordoba ou nul",
+     0.702
     ],
     "k": 0.95,
     "a": [
-     "Corn. : moins de 10,5",
-     0.546
+     "Victoire Cordoba (V1)",
+     0.537
     ],
     "s": 1
    }
@@ -109493,12 +109484,12 @@
     "v": 2,
     "p": [
      "Handicap Olympique Lyon +0,5",
-     0.709
+     0.702
     ],
     "k": 0.68,
     "a": [
-     "Corn. : plus de 8,5",
-     0.546
+     "Double chance : Le Mans ou nul",
+     0.537
     ]
    }
   },
@@ -110445,13 +110436,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Fautes : plus de 21,5",
-     0.709
+     "Fautes : moins de 26,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
      "Tirs totaux : plus de 25,5",
-     0.57
+     0.537
     ]
    }
   },
@@ -111398,13 +111389,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs totaux : plus de 25,5",
-     0.709
+     "Double chance : Udinese ou Atalanta",
+     0.678
     ],
     "k": 1.0,
     "a": [
      "Tirs cadrés : moins de 10,5",
-     0.546
+     0.536
     ]
    }
   },
@@ -112351,13 +112342,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs totaux : moins de 28,5",
-     0.709
+     "Tirs totaux : plus de 22,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Fautes : moins de 23,5",
-     0.525
+     "Corn. : moins de 9,5",
+     0.536
     ]
    }
   },
@@ -113324,13 +113315,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs totaux : plus de 22,5",
-     0.709
+     "Tirs cadrés : moins de 10,5",
+     0.678
     ],
     "k": 1.0,
     "a": [
      "St Mirren : moins de 1,5 buts",
-     0.541
+     0.536
     ]
    }
   },
@@ -114277,13 +114268,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Plus de 1,5 buts",
-     0.709
+     "Real Madrid : moins de 2,5 buts",
+     0.678
     ],
     "k": 1.0,
     "a": [
-     "Moins de 2,5 buts",
-     0.525
+     "Tirs totaux : moins de 27,5",
+     0.536
     ]
    }
   },
@@ -115230,13 +115221,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Plus de 1,5 buts",
-     0.709
+     "Tirs totaux : moins de 29,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Tirs cadrés : moins de 8,5",
-     0.546
+     "Double chance : Cadiz ou nul",
+     0.536
     ]
    }
   },
@@ -116014,12 +116005,12 @@
     "v": 2,
     "p": [
      "Moins de 3,5 buts",
-     0.709
+     0.702
     ],
     "k": 0.7,
     "a": [
-     "Corn. : moins de 9,5",
-     0.57
+     "Double chance : Moreirense ou nul",
+     0.537
     ]
    }
   },
@@ -116958,13 +116949,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Plus de 1,5 buts",
-     0.709
+     "Tirs totaux : plus de 23,5",
+     0.702
     ],
     "k": 0.95,
     "a": [
      "Paris FC : plus de 1,5 buts",
-     0.546
+     0.536
     ]
    }
   },
@@ -117911,13 +117902,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Moins de 3,5 buts",
-     0.709
+     "Tirs totaux : moins de 29,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Tirs cadrés : plus de 8,5",
-     0.525
+     "Les deux marquent : oui",
+     0.537
     ]
    }
   },
@@ -118864,13 +118855,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs totaux : moins de 28,5",
-     0.709
+     "Corn. : moins de 12,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Les deux marquent : non",
-     0.525
+     "Tirs totaux : moins de 26,5",
+     0.536
     ]
    }
   },
@@ -119817,13 +119808,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs totaux : plus de 25,5",
-     0.709
+     "Corn. : moins de 12,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Fautes : moins de 21,5",
-     0.546
+     "Les deux marquent : non",
+     0.536
     ]
    }
   },
@@ -120619,12 +120610,12 @@
     "v": 2,
     "p": [
      "Double chance : nul ou Athletic",
-     0.709
+     0.702
     ],
     "k": 0.72,
     "a": [
      "Victoire Athletic (V2)",
-     0.541
+     0.526
     ]
    }
   },
@@ -121419,13 +121410,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Elche : moins de 2,5 buts",
-     0.709
+     "Corn. : moins de 11,5",
+     0.702
     ],
     "k": 0.68,
     "a": [
-     "Handicap Elche -0,5",
-     0.546
+     "Victoire Elche (V2)",
+     0.537
     ]
    }
   },
@@ -122356,12 +122347,12 @@
     "v": 2,
     "p": [
      "Tenerife : moins de 1,5 buts",
-     0.709
+     0.702
     ],
     "k": 0.85,
     "a": [
-     "Victoire Las Palmas (V1)",
-     0.525
+     "Fautes : plus de 26,5",
+     0.537
     ]
    }
   },
@@ -123300,13 +123291,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Oviedo : moins de 1,5 buts",
-     0.709
+     "Tirs totaux : moins de 28,5",
+     0.702
     ],
     "k": 0.95,
     "a": [
-     "Double chance : Oviedo ou nul",
-     0.546
+     "Handicap Oviedo +0,5",
+     0.537
     ]
    }
   },
@@ -124253,13 +124244,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Victoire PSG (V2)",
-     0.709
+     "RC Lens : moins de 1,5 buts",
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Fautes : moins de 21,5",
-     0.57
+     "Plus de 2,5 buts",
+     0.537
     ]
    }
   },
@@ -125206,13 +125197,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs totaux : plus de 20,5",
-     0.709
+     "Tirs cadrés : moins de 9,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Fautes : plus de 23,5",
-     0.546
+     "Tirs cadrés : moins de 8,5",
+     0.558
     ]
    }
   },
@@ -126008,12 +125999,12 @@
     "v": 2,
     "p": [
      "Double chance : Celta ou nul",
-     0.709
+     0.702
     ],
     "k": 0.72,
     "a": [
      "Tirs totaux : moins de 26,5",
-     0.546
+     0.536
     ]
    }
   },
@@ -126835,13 +126826,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Moins de 2,5 buts",
-     0.709
+     "Mallorca : moins de 1,5 buts",
+     0.678
     ],
     "k": 0.74,
     "a": [
-     "Tirs totaux : moins de 25,5",
-     0.546
+     "Tirs totaux : plus de 23,5",
+     0.537
     ]
    }
   },
@@ -127788,13 +127779,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Double chance : Vitória SC ou Rio Ave",
-     0.709
+     "Rio Ave : moins de 1,5 buts",
+     0.678
     ],
     "k": 1.0,
     "a": [
      "Victoire Vitória SC (V1)",
-     0.546
+     0.536
     ]
    }
   },
@@ -128617,12 +128608,12 @@
     "v": 2,
     "p": [
      "Double chance : Leganes ou Celta B",
-     0.709
+     0.702
     ],
     "k": 0.71,
     "a": [
-     "Tirs totaux : plus de 26,5",
-     0.546
+     "Plus de 2,5 buts",
+     0.537
     ],
     "s": 1
    }
@@ -129562,13 +129553,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Handicap St Etienne +0,5",
-     0.709
+     "Double chance : nul ou St Etienne",
+     0.702
     ],
     "k": 0.95,
     "a": [
-     "Fautes : moins de 27,5",
-     0.57
+     "Les deux marquent : oui",
+     0.536
     ]
    }
   },
@@ -130498,13 +130489,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs totaux : plus de 21,5",
-     0.709
+     "Tirs totaux : moins de 28,5",
+     0.678
     ],
     "k": 0.85,
     "a": [
      "Plus de 2,5 buts",
-     0.546
+     0.537
     ]
    }
   },
@@ -131443,13 +131434,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Double chance : Reims ou Laval",
-     0.709
+     "Tirs totaux : plus de 21,5",
+     0.702
     ],
     "k": 0.95,
     "a": [
-     "Les deux marquent : oui",
-     0.546
+     "Handicap Reims -0,5",
+     0.537
     ]
    }
   },
@@ -132396,13 +132387,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Double chance : Real Betis ou Alavés",
-     0.709
+     "Handicap Real Betis +0,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
      "Tirs totaux : moins de 28,5",
-     0.546
+     0.536
     ]
    }
   },
@@ -133332,13 +133323,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Moins de 3,5 buts",
-     0.709
+     "Handicap Ceuta +1,5",
+     0.678
     ],
     "k": 0.85,
     "a": [
-     "Tirs cadrés : moins de 9,5",
-     0.57
+     "Plus de 2,5 buts",
+     0.536
     ]
    }
   },
@@ -134106,13 +134097,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Fautes : plus de 23,5",
-     0.709
+     "Double chance : Estoril Praia ou nul",
+     0.702
     ],
     "k": 0.7,
     "a": [
-     "Corn. : moins de 9,5",
-     0.546
+     "Tirs totaux : moins de 27,5",
+     0.536
     ]
    }
   },
@@ -135051,13 +135042,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs totaux : plus de 22,5",
-     0.709
+     "Tirs cadrés : moins de 10,5",
+     0.702
     ],
     "k": 0.95,
     "a": [
-     "Monza : moins de 1,5 buts",
-     0.525
+     "Tirs cadrés : moins de 9,5",
+     0.537
     ],
     "s": 1
    }
@@ -135997,13 +135988,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Fautes : moins de 23,5",
-     0.709
+     "Victoire Roma (V2)",
+     0.678
     ],
     "k": 0.95,
     "a": [
      "Tirs cadrés : moins de 10,5",
-     0.546
+     0.537
     ]
    }
   },
@@ -136954,13 +136945,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs totaux : plus de 23,5",
-     0.709
+     "Fautes : plus de 20,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Moins de 2,5 buts",
-     0.546
+     "Tirs totaux : plus de 25,5",
+     0.537
     ]
    }
   },
@@ -137911,13 +137902,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs totaux : plus de 24,5",
-     0.709
+     "Tirs totaux : moins de 29,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
      "Fautes : plus de 22,5",
-     0.546
+     0.537
     ]
    }
   },
@@ -138727,12 +138718,12 @@
     "v": 2,
     "p": [
      "Moins de 3,5 buts",
-     0.709
+     0.702
     ],
     "k": 0.78,
     "a": [
-     "Tirs totaux : moins de 28,5",
-     0.546
+     "Tirs totaux : plus de 26,5",
+     0.537
     ]
    }
   },
@@ -139684,12 +139675,12 @@
     "v": 2,
     "p": [
      "Double chance : Everton ou Aston Villa",
-     0.709
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Double chance : Everton ou nul",
-     0.546
+     "Handicap Everton +0,5",
+     0.537
     ]
    }
   },
@@ -140636,13 +140627,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Double chance : Milan ou Fiorentina",
-     0.709
+     "Tirs cadrés : moins de 11,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
      "Victoire Milan (V1)",
-     0.546
+     0.537
     ]
    }
   },
@@ -141585,13 +141576,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs cadrés : plus de 6,5",
-     0.709
+     "Fautes : moins de 27,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Victoire Liverpool (V2)",
-     0.546
+     "Tirs totaux : moins de 29,5",
+     0.537
     ]
    }
   },
@@ -142539,12 +142530,12 @@
     "v": 2,
     "p": [
      "Handicap Torino +1,5",
-     0.709
+     0.702
     ],
     "k": 1.0,
     "a": [
      "Tirs totaux : plus de 25,5",
-     0.546
+     0.537
     ],
     "s": 1
    }
@@ -143341,12 +143332,12 @@
     "v": 2,
     "p": [
      "Bologna : moins de 2,5 buts",
-     0.668
+     0.678
     ],
     "k": 0.71,
     "a": [
-     "Plus de 3,5 buts",
-     0.525
+     "Bologna : plus de 1,5 buts",
+     0.537
     ]
    }
   },
@@ -144293,13 +144284,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Fautes : moins de 27,5",
-     0.709
+     "Plus de 1,5 buts",
+     0.678
     ],
     "k": 1.0,
     "a": [
-     "Tirs totaux : moins de 26,5",
-     0.525
+     "Tirs totaux : moins de 27,5",
+     0.536
     ]
    }
   },
@@ -145246,13 +145237,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Double chance : nul ou Como 1907",
-     0.709
+     "Tirs totaux : plus de 24,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
      "Tirs totaux : plus de 26,5",
-     0.546
+     0.537
     ]
    }
   },
@@ -146204,12 +146195,12 @@
     "v": 2,
     "p": [
      "Tottenham : moins de 1,5 buts",
-     0.709
+     0.702
     ],
     "k": 1.0,
     "a": [
-     "Fautes : plus de 22,5",
-     0.546
+     "Tirs totaux : plus de 24,5",
+     0.536
     ]
    }
   },
@@ -147160,13 +147151,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Handicap Crystal Palace +1,5",
-     0.709
+     "Tirs totaux : plus de 22,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
      "Victoire Chelsea (V2)",
-     0.546
+     0.536
     ]
    }
   },
@@ -147976,12 +147967,12 @@
     "v": 2,
     "p": [
      "Tirs totaux : plus de 24,5",
-     0.668
+     0.702
     ],
     "k": 0.74,
     "a": [
      "Handicap Ipswich Town +0,5",
-     0.546
+     0.537
     ]
    }
   },
@@ -148928,13 +148919,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs totaux : plus de 23,5",
-     0.709
+     "Plus de 2,5 buts",
+     0.702
     ],
     "k": 1.0,
     "a": [
      "Les deux marquent : oui",
-     0.541
+     0.537
     ]
    }
   },
@@ -149877,13 +149868,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Plus de 1,5 buts",
-     0.709
+     "Tirs cadrés : moins de 9,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
      "Tirs cadrés : moins de 8,5",
-     0.546
+     0.537
     ]
    }
   },
@@ -151201,13 +151192,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs totaux : plus de 24,5",
-     0.709
+     "Tirs cadrés : plus de 7,5",
+     0.702
     ],
     "k": 0.95,
     "a": [
-     "Tirs totaux : moins de 29,5",
-     0.546
+     "Udinese : moins de 1,5 buts",
+     0.537
     ],
     "s": 1
    }
@@ -152155,13 +152146,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Tirs totaux : plus de 24,5",
-     0.709
+     "Handicap Cagliari +1,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
      "Napoli : moins de 1,5 buts",
-     0.546
+     0.536
     ]
    }
   },
@@ -153112,13 +153103,13 @@
    "nip": {
     "v": 2,
     "p": [
-     "Fautes : moins de 26,5",
-     0.709
+     "Fautes : plus de 21,5",
+     0.702
     ],
     "k": 1.0,
     "a": [
      "Tirs cadrés : plus de 9,5",
-     0.57
+     0.537
     ]
    }
   },
@@ -154871,7 +154862,7 @@
   "st. patricks": "https://r2.thesportsdb.com/images/media/team/badge/bbh2qc1788970563.png",
   "dundalk": "https://r2.thesportsdb.com/images/media/team/badge/uzyrla1770290793.png",
   "sao paulo": "https://r2.thesportsdb.com/images/media/team/badge/sxpupx1473538135.png",
-  "__intl": "sélections : 5 matchs ajoutés (uefa.nations: 0 matchs ; fifa.friendly: 1 matchs ; caf.nations: 0 matchs ; caf.nations_qual: 0 matchs ; fifa.world: 0 matchs ; fifa.worldq.caf: 0 matchs ; fifa.worldq.uefa: 0 matchs ; fifa.worldq.conmebol: 0 matchs ; fifa.worldq.afc: 0 matchs ; fifa.worldq.concacaf: 0 matchs ; uefa.euro: 0 matchs ; uefa.euroq: 0 matchs ; conmebol.america: 0 matchs ; concacaf.gold: 0 matchs ; concacaf.nations.league: 0 matchs ; afc.asian.cup: 4 matchs ; fifa.arab.cup: 0 matchs (erreur : HTTP Error 400: Bad Request) ; uefa.nations stats : aucun match terminé trouvé ; caf.nations stats : aucun match terminé trouvé) ; NIPER PRO v2 (2026-12-20) : 152 matchs",
+  "__intl": "sélections : 5 matchs ajoutés (uefa.nations: 0 matchs ; fifa.friendly: 1 matchs ; caf.nations: 0 matchs ; caf.nations_qual: 0 matchs ; fifa.world: 0 matchs ; fifa.worldq.caf: 0 matchs ; fifa.worldq.uefa: 0 matchs ; fifa.worldq.conmebol: 0 matchs ; fifa.worldq.afc: 0 matchs ; fifa.worldq.concacaf: 0 matchs ; uefa.euro: 0 matchs ; uefa.euroq: 0 matchs ; conmebol.america: 0 matchs ; concacaf.gold: 0 matchs ; concacaf.nations.league: 0 matchs ; afc.asian.cup: 4 matchs ; fifa.arab.cup: 0 matchs (erreur : HTTP Error 400: Bad Request) ; uefa.nations stats : aucun match terminé trouvé ; caf.nations stats : aucun match terminé trouvé) ; NIPER PRO v2 (2027-01-01) : 151 matchs",
   "japon": "https://flagcdn.com/w80/jp.png",
   "brésil": "https://flagcdn.com/w80/br.png",
   "kosovo": "https://flagcdn.com/w80/xk.png",
